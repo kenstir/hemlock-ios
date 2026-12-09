@@ -19,7 +19,7 @@
   - Upgrade to Alamofire-5.12.2
   - Upgrade to firebase-ios-sdk-13.1.1 and drop unnecessary Firestore dependencies
   - Upgrade to Valet 5
-  - Upgrade to fastlane 2.241.2
+  - Upgrade to fastlane 2.242.0
 * chore: Opt out of ad network attribution in Info.plist (cwmars, indiana, mo, owwl, sagecat)
   Other apps were already opted out
 * chore: Migrate all logging to structured logging using Logger
