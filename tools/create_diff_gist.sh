@@ -39,4 +39,4 @@ esac
 # create the gist
 
 git diff $tag $target -- $file \
-    | gh gist create - -f ${app}_changes.diff -d "$title" -w
+    | gh gist create - -f ${app}_ios_changes.diff -d "$title" -w
