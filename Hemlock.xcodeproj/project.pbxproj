@@ -75,6 +75,7 @@
 		D20FCB3130A2552900E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB3030A2552900E48A5E /* Valet */; };
 		D20FCB3330A2553600E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB3230A2553600E48A5E /* Valet */; };
 		D20FCB3530A2554800E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB3430A2554800E48A5E /* Valet */; };
+		D210585D30CC7E2300E8F572 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = D210585C30CC7E2300E8F572 /* AppIcon.icon */; };
 		D21090C624D7243F004FE532 /* MessageMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21090C524D7243F004FE532 /* MessageMap.swift */; };
 		D21090C824D7243F004FE532 /* MessageMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21090C524D7243F004FE532 /* MessageMap.swift */; };
 		D21090C924D7243F004FE532 /* MessageMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21090C524D7243F004FE532 /* MessageMap.swift */; };
@@ -1798,6 +1799,7 @@
 		D20D14D520B78CD8008F66B0 /* CheckoutsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutsTableViewCell.swift; sourceTree = "<group>"; };
 		D20EE9D72094BC9100AF261D /* MiscTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiscTests.swift; sourceTree = "<group>"; };
 		D20F1A502B924B7300C76FC0 /* PlaceHold.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = PlaceHold.storyboard; path = Source/Scenes/PlaceHold/PlaceHold.storyboard; sourceTree = SOURCE_ROOT; };
+		D210585C30CC7E2300E8F572 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		D21090C524D7243F004FE532 /* MessageMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageMap.swift; sourceTree = "<group>"; };
 		D21090D024D726FA004FE532 /* fail_part_msg_map.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = fail_part_msg_map.json; sourceTree = "<group>"; };
 		D21090D324D7275A004FE532 /* fail_part_msg_map.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = fail_part_msg_map.json; sourceTree = "<group>"; };
@@ -2560,6 +2562,7 @@
 			isa = PBXGroup;
 			children = (
 				D2647871291708AA00B672AC /* custom_strings.json */,
+				D210585C30CC7E2300E8F572 /* AppIcon.icon */,
 				D25EECD328A1EB2D0090F108 /* AppFactory.swift */,
 				D25EECD228A1EB2D0090F108 /* OwwlAppBehavior.swift */,
 				D25EECD628A1EB2D0090F108 /* OwwlAppConfiguration.swift */,
@@ -3397,6 +3400,7 @@
 				D25EECB828A1E8310090F108 /* LICENSE.txt in Resources */,
 				D25EECB928A1E8310090F108 /* Holds.storyboard in Resources */,
 				D25EECBA28A1E8310090F108 /* BookBagDetails.storyboard in Resources */,
+				D210585D30CC7E2300E8F572 /* AppIcon.icon in Resources */,
 				D293EC1B297CC33F00C9F1C4 /* Messages.storyboard in Resources */,
 				D2D074A82E75CD12003DFCCF /* PrivacyInfo.xcprivacy in Resources */,
 				D2EA311D2B3F50FE004CEF6E /* History.storyboard in Resources */,
