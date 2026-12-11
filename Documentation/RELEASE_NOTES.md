@@ -13,7 +13,7 @@
 * Fix app display name back to "Evergreen Indiana" (indiana)
 * Fix app display name back to "Missouri Evergreen" (mo)
 * Fix app display name back to "SageCat" (sagecat)
-* Report "Server offline" if login fails and the error indicates the server is offline.  This improves on "Response is not JSON" or "Connect timeout has expired".
+* Report "Server offline" if login fails and the error indicates the server is offline.  This improves on "response is not JSON" or "the request timed out".  Add "turn off your VPN" if it appears a VPN is active.
 * chore: Adopt UIScene lifecycle as mandated by iOS 27
 * chore: Migrate all dependencies from Carthage to Swift Package Manager to simplify maintenance
 * chore: Upgrade app dependencies to simplify maintenance
