@@ -10,6 +10,7 @@
 * Fix issue where Login could fail on trailing space in username field
 * Fix issue where highland cow appeared for missing jacket cover (cwmars)
 * Fix issue where the synopsis and Subject might be blank on Details screen
+* Fixed error "expected object, got empty" when viewing Holds and an item on hold is marked deleted in the database
 * Fix app display name back to "Evergreen Indiana" (indiana)
 * Fix app display name back to "Missouri Evergreen" (mo)
 * Fix app display name back to "SageCat" (sagecat)
