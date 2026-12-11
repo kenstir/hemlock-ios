@@ -315,6 +315,15 @@
 		D234700224E8B71400FF4433 /* UIBarButtonItem+Badge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */; };
 		D234700324E8B71400FF4433 /* UIBarButtonItem+Badge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */; };
 		D234700424E8B71400FF4433 /* UIBarButtonItem+Badge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */; };
+		D236F4BF30CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C030CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C130CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C230CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C330CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C430CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C530CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C630CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C730CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
 		D2385E2C2091400D00FE0C89 /* IDLParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2385E2B2091400D00FE0C89 /* IDLParserTests.swift */; };
 		D2385E2E20914E6C00FE0C89 /* TestData in Resources */ = {isa = PBXBuildFile; fileRef = D2385E2D20914E6B00FE0C89 /* TestData */; };
 		D23A1C9B2EE614CE003A673E /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = D23A1C9A2EE614CE003A673E /* FirebaseAnalyticsCore */; };
@@ -1837,6 +1846,7 @@
 		D23398792E3BB64F00CBDAEB /* EvergreenAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvergreenAuthService.swift; sourceTree = "<group>"; };
 		D23398852E3BC3DB00CBDAEB /* Gateway+Async.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Gateway+Async.swift"; sourceTree = "<group>"; };
 		D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIBarButtonItem+Badge.swift"; sourceTree = "<group>"; };
+		D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkUtils.swift; sourceTree = "<group>"; };
 		D2385E2B2091400D00FE0C89 /* IDLParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDLParserTests.swift; sourceTree = "<group>"; };
 		D2385E2D20914E6B00FE0C89 /* TestData */ = {isa = PBXFileReference; lastKnownFileType = folder; path = TestData; sourceTree = SOURCE_ROOT; };
 		D23C304D20E5C6C800666A2B /* PinesTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinesTheme.swift; sourceTree = "<group>"; };
@@ -2393,6 +2403,7 @@
 				D2CF924122471D210009C06A /* Utils.swift */,
 				D2DE83EB20F5AC280027FAA1 /* XUtils.swift */,
 				D219388F30A699A2008EB346 /* Logger.swift */,
+				D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */,
 			);
 			path = Utils;
 			sourceTree = "<group>";
@@ -3825,6 +3836,7 @@
 				D2029B5B297DBF89000FF4C1 /* MessageDetailsViewController.swift in Sources */,
 				D2931A9F272DE56500CBA5AA /* BookBagItem.swift in Sources */,
 				D23398742E3BB3EA00CBDAEB /* LoaderService.swift in Sources */,
+				D236F4C730CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2C3005E2E3E660A0082C308 /* EvergreenUserService.swift in Sources */,
 				D210EBE422B1EE55002FB5E0 /* GatewayResponse.swift in Sources */,
 				D2BB66B1297CA2BF007E19E7 /* MessagesTableViewCell.swift in Sources */,
@@ -3939,6 +3951,7 @@
 				D27D87C12E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D246290A273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE784C2F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C330CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492929D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D23E9F6C23B9200A0030F5C1 /* LoginViewController.swift in Sources */,
 				D23E9F7023B9200A0030F5C1 /* UIColor+.swift in Sources */,
@@ -4096,6 +4109,7 @@
 				D27D87C02E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D2462906273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE784E2F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C130CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492329D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D2477BB824785A6B00FD4CF6 /* LoginViewController.swift in Sources */,
 				D2477BBC24785A6B00FD4CF6 /* UIColor+.swift in Sources */,
@@ -4253,6 +4267,7 @@
 				D27D87C62E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D246290B273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE784F2F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C630CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492429D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D2572AA824AD7755000BA698 /* LoginViewController.swift in Sources */,
 				D2572AAC24AD7755000BA698 /* UIColor+.swift in Sources */,
@@ -4410,6 +4425,7 @@
 				D27D87C82E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D25EEC4B28A1E8310090F108 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE78522F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C430CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492729D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D25EEC4C28A1E8310090F108 /* LoginViewController.swift in Sources */,
 				D25EEC4F28A1E8310090F108 /* UIColor+.swift in Sources */,
@@ -4585,6 +4601,7 @@
 				D276DA9121336B20007FAA31 /* MainTableViewCell.swift in Sources */,
 				D296EE0D21338030009BDB12 /* AppFactory.swift in Sources */,
 				D276DA9221336B20007FAA31 /* EvergreenHoldRecord.swift in Sources */,
+				D236F4C030CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2483F382E5923C100D850CA /* EvergreenAsync.swift in Sources */,
 				D21981FA235BC7BC003AE531 /* CodedValueMap.swift in Sources */,
 				D29273742ED5348A004CAD82 /* HoldRecord.swift in Sources */,
@@ -4741,6 +4758,7 @@
 				D260755820E0860300795124 /* EvergreenOrganization.swift in Sources */,
 				D27990D020DDD473003B451E /* MainTableViewCell.swift in Sources */,
 				D21981FB235BC7BC003AE531 /* CodedValueMap.swift in Sources */,
+				D236F4C530CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2483F422E5923C100D850CA /* EvergreenAsync.swift in Sources */,
 				D20B2FF022CE7BF500F69848 /* Link.swift in Sources */,
 				D29273732ED5348A004CAD82 /* HoldRecord.swift in Sources */,
@@ -4879,6 +4897,7 @@
 				D27D87C42E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D2462909273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE78502F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C230CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492829D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				FAA9E31A21962296006BA666 /* ShowCardViewController.swift in Sources */,
 				D29C7210209248F500E90952 /* OSRFCoder.swift in Sources */,
@@ -5126,6 +5145,7 @@
 				D2BDA62B22D176BD00D9B60C /* GatewayResponse.swift in Sources */,
 				D2029B61297DBF89000FF4C1 /* MessageDetailsViewController.swift in Sources */,
 				D233986F2E3BB3EA00CBDAEB /* LoaderService.swift in Sources */,
+				D236F4BF30CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2C300602E3E660A0082C308 /* EvergreenUserService.swift in Sources */,
 				D2931AA4272DE56500CBA5AA /* BookBagItem.swift in Sources */,
 				D2BDA62C22D176BD00D9B60C /* EvergreenSMSCarrier.swift in Sources */,
