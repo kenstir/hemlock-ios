@@ -1,7 +1,5 @@
 //
-//  HemlockError.swift
-//
-//  Copyright (C) 2018 Kenneth H. Cox
+//  Copyright (c) 2026 Kenneth H. Cox
 //
 //  This program is free software; you can redistribute it and/or
 //  modify it under the terms of the GNU General Public License
@@ -14,8 +12,10 @@
 //  GNU General Public License for more details.
 //
 //  You should have received a copy of the GNU General Public License
-//  along with this program; if not, write to the Free Software
-//  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
+//  along with this program; if not, see <https://www.gnu.org/licenses/>.
+
+import Alamofire
+import Foundation
 
 public enum HemlockError: Error {
     case sessionExpired
@@ -60,6 +60,43 @@ func isSessionExpired(error: Error) -> Bool {
         default:
             return false
         }
+    }
+    return false
+}
+
+/// Returns true if the error (or any error it wraps) indicates the server
+/// is unreachable: device offline, connection refused or blocked, timeout, or DNS failure.
+func isServerOffline(error: Error) -> Bool {
+    // TODO: Call this function through a service layer interface (App.svc.x)
+    if GatewayResponse.isGatewayServerOffline(error: error) {
+        return true
+    }
+
+    let offlineCodes: Set<Int> = [
+        NSURLErrorNotConnectedToInternet,
+        NSURLErrorCannotConnectToHost,
+        NSURLErrorTimedOut,
+        NSURLErrorCannotFindHost,
+        NSURLErrorDNSLookupFailed,
+        NSURLErrorNetworkConnectionLost,
+        NSURLErrorDataNotAllowed,
+        NSURLErrorInternationalRoamingOff,
+    ]
+
+    var current: Error? = error
+    var depth = 0
+    while let err = current, depth < 10 {
+        let ns = err as NSError
+        if ns.domain == NSURLErrorDomain && offlineCodes.contains(ns.code) {
+            return true
+        }
+        // Unwrap Alamofire's wrapper, then any NSUnderlyingError
+        if let afError = err as? AFError, let underlying = afError.underlyingError {
+            current = underlying
+        } else {
+            current = ns.userInfo[NSUnderlyingErrorKey] as? Error
+        }
+        depth += 1
     }
     return false
 }
