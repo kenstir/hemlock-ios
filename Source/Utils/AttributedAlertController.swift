@@ -90,15 +90,22 @@ final class AttributedAlertController: UIViewController, UITextViewDelegate {
 
         view.backgroundColor = UIColor.black.withAlphaComponent(0.4)
 
+        // Large continuous corners like the iOS 26+ alert
+        let cornerRadius: CGFloat = 34
+
         let container = UIView()
-        //container.backgroundColor = .systemBackground
-        container.layer.cornerRadius = 14
+        container.layer.cornerRadius = cornerRadius
+        container.layer.cornerCurve = .continuous
+        container.layer.shadowColor = UIColor.black.cgColor
+        container.layer.shadowOpacity = 0.2
+        container.layer.shadowRadius = 24
+        container.layer.shadowOffset = CGSize(width: 0, height: 8)
         container.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(container)
 
-        let blur = UIBlurEffect(style: .systemChromeMaterial)
-        let blurView = UIVisualEffectView(effect: blur)
-        blurView.layer.cornerRadius = 14
+        let blurView = UIVisualEffectView(effect: Self.makeBackgroundEffect())
+        blurView.layer.cornerRadius = cornerRadius
+        blurView.layer.cornerCurve = .continuous
         blurView.layer.masksToBounds = true
         blurView.translatesAutoresizingMaskIntoConstraints = false
 
@@ -113,7 +120,7 @@ final class AttributedAlertController: UIViewController, UITextViewDelegate {
 
         let stack = UIStackView()
         stack.axis = .vertical
-        stack.spacing = 12
+        stack.spacing = 16
         stack.translatesAutoresizingMaskIntoConstraints = false
         container.addSubview(stack)
 
@@ -153,23 +160,41 @@ final class AttributedAlertController: UIViewController, UITextViewDelegate {
         // Layout
         NSLayoutConstraint.activate([
             container.centerYAnchor.constraint(equalTo: view.centerYAnchor),
-            container.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 40),
-            container.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -40),
+            container.centerXAnchor.constraint(equalTo: view.centerXAnchor),
+            container.leadingAnchor.constraint(greaterThanOrEqualTo: view.leadingAnchor, constant: 32),
+            container.trailingAnchor.constraint(lessThanOrEqualTo: view.trailingAnchor, constant: -32),
+            container.widthAnchor.constraint(lessThanOrEqualToConstant: 340),
 
-            stack.topAnchor.constraint(equalTo: container.topAnchor, constant: 20),
-            stack.leadingAnchor.constraint(equalTo: container.leadingAnchor, constant: 16),
-            stack.trailingAnchor.constraint(equalTo: container.trailingAnchor, constant: -16),
-            stack.bottomAnchor.constraint(equalTo: container.bottomAnchor, constant: -16),
+            stack.topAnchor.constraint(equalTo: container.topAnchor, constant: 28),
+            stack.leadingAnchor.constraint(equalTo: container.leadingAnchor, constant: 20),
+            stack.trailingAnchor.constraint(equalTo: container.trailingAnchor, constant: -20),
+            stack.bottomAnchor.constraint(equalTo: container.bottomAnchor, constant: -20),
         ])
+
+        // Prefer the full width when there is room
+        let preferredWidth = container.widthAnchor.constraint(equalToConstant: 340)
+        preferredWidth.priority = .defaultHigh
+        preferredWidth.isActive = true
+    }
+
+    /// Liquid Glass on iOS 26+, system blur on earlier releases.
+    private static func makeBackgroundEffect() -> UIVisualEffect {
+        #if compiler(>=6.2)
+        if #available(iOS 26.0, *) {
+            return UIGlassEffect()
+        }
+        #endif
+        return UIBlurEffect(style: .systemThickMaterial)
     }
 
     private func makeButtonStack() -> UIView {
-        let isVertical = actions.count > 1
+        // Like the system alert: up to two buttons side by side, otherwise stacked
+        let isVertical = actions.count > 2
 
         let stack = UIStackView()
         stack.axis = isVertical ? .vertical : .horizontal
-        stack.spacing = 0
-        stack.distribution = .equalSpacing
+        stack.spacing = 8
+        stack.distribution = .fillEqually
         stack.translatesAutoresizingMaskIntoConstraints = false
 
         let container = UIView()
@@ -184,43 +209,42 @@ final class AttributedAlertController: UIViewController, UITextViewDelegate {
             stack.trailingAnchor.constraint(equalTo: container.trailingAnchor),
         ])
 
-        for action in actions {
-            stack.addArrangedSubview(makeSeparator(isVertical: isVertical))
+        // Show the cancel button first when side by side, like the system alert
+        let ordered = isVertical ? actions : actions.sorted { $0.style == .cancel && $1.style != .cancel }
+        for action in ordered {
             stack.addArrangedSubview(makeButton(for: action))
         }
 
         return container
     }
 
-    private func makeSeparator(isVertical: Bool) -> UIView {
-        let view = UIView()
-        view.backgroundColor = UIColor.separator
-
-        let thickness = 1.0 / UIScreen.main.scale
-
-        if isVertical {
-            view.heightAnchor.constraint(equalToConstant: thickness).isActive = true
-        } else {
-            view.widthAnchor.constraint(equalToConstant: thickness).isActive = true
-        }
-
-        return view
-    }
-
+    /// Capsule-shaped buttons: a tinted pill for the default action, a gray pill for cancel.
     private func makeButton(for action: AlertAction) -> UIButton {
-        let button = UIButton(type: .system)
-        button.setTitle(action.title, for: .normal)
-        //button.titleLabel?.font = .preferredFont(forTextStyle: .headline)
-
+        var config: UIButton.Configuration
         switch action.style {
         case .default:
-            button.setTitleColor(App.theme.accentColor, for: .normal)
-            Style.styleButton(asPlain: button)
+            config = .filled()
+            config.baseBackgroundColor = App.theme.accentColor
+            config.baseForegroundColor = .white
         case .cancel:
-            button.setTitleColor(.label, for: .normal)
+            config = .gray()
+            config.baseForegroundColor = .label
         case .destructive:
-            button.setTitleColor(.systemRed, for: .normal)
+            config = .tinted()
+            config.baseBackgroundColor = .systemRed
+            config.baseForegroundColor = .systemRed
         }
+        config.cornerStyle = .capsule
+        config.title = action.title
+        config.contentInsets = NSDirectionalEdgeInsets(top: 12, leading: 16, bottom: 12, trailing: 16)
+        config.titleTextAttributesTransformer = UIConfigurationTextAttributesTransformer { attrs in
+            var attrs = attrs
+            attrs.font = UIFont.preferredFont(forTextStyle: .headline)
+            return attrs
+        }
+
+        let button = UIButton(configuration: config)
+        button.heightAnchor.constraint(greaterThanOrEqualToConstant: 48).isActive = true
 
         button.addAction(UIAction { [weak self] _ in
             self?.dismiss(animated: true) {
