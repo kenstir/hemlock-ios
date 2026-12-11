@@ -118,6 +118,16 @@ struct GatewayResponse {
         return "Internal Server Error: response is not JSON"
     }
 
+    static func isGatewayServerOffline(error: Error) -> Bool {
+        if let gatewayError = error as? GatewayError {
+            let msg = gatewayError.localizedDescription
+            if (msg.contains("response is not JSON")) {
+                return true
+            }
+        }
+        return false
+    }
+
     init(_ data: Data) {
         self.init()
         guard let json = decodeJSON(data) else {

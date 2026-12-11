@@ -158,9 +158,11 @@ extension UIViewController {
     }
 
     func showServerOfflineAlert(_ error: Error) {
-        let html = "The server appears to be offline.  Try again later or visit <a href='\(App.config.url)'>\(App.config.url)</a>"
+        let title = "Can't connect to server"
+        let desc = error.localizedDescription
+        let html = "The server at <a href='\(App.config.url)'>\(App.config.url)</a> is offline or unreachable.  Turn off the VPN if you have one or try again later.  (\(desc))"
         let str = AttributedAlertController.attributedString(fromHTML: html) ?? NSAttributedString(string: html)
-        let alert = AttributedAlertController(title: "Server is offline", message: str)
+        let alert = AttributedAlertController(title: title, message: str)
         alert.addAction(AlertAction(title: "OK", style: .default))
         self.present(alert, animated: true)
     }

@@ -1,7 +1,5 @@
 //
-//  MiscTests.swift
-//
-//  Copyright (C) 2018 Kenneth H. Cox
+//  Copyright (c) 2026 Kenneth H. Cox
 //
 //  This program is free software; you can redistribute it and/or
 //  modify it under the terms of the GNU General Public License
@@ -14,8 +12,7 @@
 //  GNU General Public License for more details.
 //
 //  You should have received a copy of the GNU General Public License
-//  along with this program; if not, write to the Free Software
-//  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
+//  along with this program; if not, see <https://www.gnu.org/licenses/>.
 
 import XCTest
 @testable import Hemlock
@@ -77,33 +74,6 @@ class MiscTests: XCTestCase {
         }
     }
 
-    // Test that HemlockError can override the localizedDescription by conforming to LocalizedError
-    func testHemlockError() {
-        let err = HemlockError.unexpectedNetworkResponse("because")
-        let desc = err.errorDescription
-        print("desc: \(desc ?? "")")
-        XCTAssertEqual("Unexpected network response: because", desc)
-        
-        let baseError = err as Error
-        let baseDesc = baseError.localizedDescription
-        print("base: \(baseDesc)")
-        XCTAssertEqual("Unexpected network response: because", baseDesc)
-    }
-    
-    func test_isSessionExpiredError() {
-        let unexpectedError = HemlockError.unexpectedNetworkResponse("because")
-        XCTAssertFalse(isSessionExpired(error: unexpectedError))
-        
-        let serverError = HemlockError.serverError("because")
-        XCTAssertFalse(isSessionExpired(error: serverError))
-        
-        let hemlockSessionExpiredError = HemlockError.sessionExpired
-        XCTAssertTrue(isSessionExpired(error: hemlockSessionExpiredError))
-        
-        let gwerr = GatewayError.event(ilsevent: 1001, textcode: "NO_SESSION", desc: "Login session has timed out or does not exist", failpart: nil)
-        XCTAssertTrue(isSessionExpired(error: gwerr))
-    }
-    
     // Test ways to parse a date string
     func testDateParsing() {
         let apiDate = "2017-05-01T14:03:24-0400"

@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D200E5CA30CB8E540044C2FC /* HemlockErrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D200E5C930CB8E540044C2FC /* HemlockErrorTests.swift */; };
 		D2029B4F297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */; };
 		D2029B51297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */; };
 		D2029B52297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */; };
@@ -1770,6 +1771,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		D200E5C930CB8E540044C2FC /* HemlockErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HemlockErrorTests.swift; sourceTree = "<group>"; };
 		D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = MessageDetails.storyboard; sourceTree = "<group>"; };
 		D2029B5A297DBF89000FF4C1 /* MessageDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageDetailsViewController.swift; sourceTree = "<group>"; };
 		D2096E16244BACD800627FF5 /* cwmars-pro.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "cwmars-pro.xcassets"; sourceTree = "<group>"; };
@@ -2409,6 +2411,7 @@
 				D259671824511CA90076267D /* UtilsTests.swift */,
 				D27889452F8DA538001CA1DF /* TokenStoreTests.swift */,
 				D2798CA5305ADD2F001C4BB5 /* Collection+Tests.swift */,
+				D200E5C930CB8E540044C2FC /* HemlockErrorTests.swift */,
 			);
 			path = Utils;
 			sourceTree = "<group>";
@@ -5037,6 +5040,7 @@
 				D27889462F8DA538001CA1DF /* TokenStoreTests.swift in Sources */,
 				D22D0C8B22425E6500DBB31A /* AnalyticsTests.swift in Sources */,
 				D228684B2ED4CA5200E2DAEB /* TypeHelpersTests.swift in Sources */,
+				D200E5CA30CB8E540044C2FC /* HemlockErrorTests.swift in Sources */,
 				D24D87A32B730D2200F1B77E /* AppBehaviorTests.swift in Sources */,
 				D2806A9121B33F6000F308F4 /* BarcodeUtilsTests.swift in Sources */,
 				D231B52220804DF900478D25 /* AlamoTests.swift in Sources */,
