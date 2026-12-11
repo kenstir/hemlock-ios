@@ -4,6 +4,7 @@
 
 ### New
 * This is the last release with support for iOS 15 and iOS 16; starting with version 5.0, we will support iOS 17+
+* New liquid glass app icon (owwl)
 
 ### Fixed
 * Fix issue where Login button was disabled if there was any error during app launch
@@ -14,7 +15,7 @@
 * Fix app display name back to "Evergreen Indiana" (indiana)
 * Fix app display name back to "Missouri Evergreen" (mo)
 * Fix app display name back to "SageCat" (sagecat)
-* Report "Server offline" if login fails and the error indicates the server is offline.  This improves on "response is not JSON" or "the request timed out".  Add "turn off your VPN" if it appears a VPN is active.
+* Improve user experience of server offline errors.  Report "Server offline" if login fails and the server appears offline.  This improves on "response is not JSON" or "the request timed out".  Add "turn off your VPN" if it appears a VPN is active.
 * chore: Adopt UIScene lifecycle as mandated by iOS 27
 * chore: Migrate all dependencies from Carthage to Swift Package Manager to simplify maintenance
 * chore: Upgrade app dependencies to simplify maintenance
