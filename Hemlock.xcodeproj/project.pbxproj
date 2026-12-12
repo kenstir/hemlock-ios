@@ -1632,6 +1632,7 @@
 		D2E409032BD1F5A900148FD5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D2E409022BD1F5A800148FD5 /* GoogleService-Info.plist */; };
 		D2E409082BD1F72C00148FD5 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = D2E409072BD1F72C00148FD5 /* FirebaseCrashlytics */; };
 		D2E4090A2BD1F72C00148FD5 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = D2E409092BD1F72C00148FD5 /* FirebaseMessaging */; };
+		D2E483E230CCC74600FB3B75 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = D2E483E130CCC74600FB3B75 /* AppIcon.icon */; };
 		D2E7E2FE2F493FE70066D52B /* EvergreenAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */; };
 		D2E7E2FF2F493FE70066D52B /* EvergreenAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */; };
 		D2E7E3002F493FE70066D52B /* EvergreenAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */; };
@@ -2069,6 +2070,7 @@
 		D2E3B2D12E526BAD00EBFCF0 /* EvergreenCircService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvergreenCircService.swift; sourceTree = "<group>"; };
 		D2E409022BD1F5A800148FD5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		D2E4090B2BD310AE00148FD5 /* pines.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = pines.entitlements; sourceTree = "<group>"; };
+		D2E483E130CCC74600FB3B75 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvergreenAccount.swift; sourceTree = "<group>"; };
 		D2E7E3072F4943BB0066D52B /* SMSCarrier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMSCarrier.swift; sourceTree = "<group>"; };
 		D2E7E3112F4A28350066D52B /* Collection+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Collection+.swift"; sourceTree = "<group>"; };
@@ -2577,6 +2579,7 @@
 		D276DAE521336B9F007FAA31 /* cwmars_app */ = {
 			isa = PBXGroup;
 			children = (
+				D2E483E130CCC74600FB3B75 /* AppIcon.icon */,
 				D2F557392EF380EE003BE964 /* custom_strings.json */,
 				D296EE0A2133802F009BDB12 /* AppFactory.swift */,
 				D296EE092133802F009BDB12 /* CwmarsAppConfiguration.swift */,
@@ -3454,6 +3457,7 @@
 				D290A4032D29E52E00A08A6E /* GoogleService-Info.plist in Resources */,
 				D2029B51297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */,
 				D2F3537429D0F09800494763 /* Results.storyboard in Resources */,
+				D2E483E230CCC74600FB3B75 /* AppIcon.icon in Resources */,
 				D276DAD721336B20007FAA31 /* CopyInfo.storyboard in Resources */,
 				D23371102A6C78830080294F /* Login.storyboard in Resources */,
 				D276DAD821336B20007FAA31 /* Search.storyboard in Resources */,
