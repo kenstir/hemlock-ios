@@ -4,8 +4,14 @@
     {
       "layers" : [
         {
-          "image-name" : "cwmars_1024_sharpened.png",
-          "name" : "cwmars_1024_sharpened"
+          "hidden" : false,
+          "image-name" : "app_icon_1024_v3.png",
+          "name" : "app_icon_1024_v3"
+        },
+        {
+          "hidden" : true,
+          "image-name" : "cwmars_1024_app_icon_v2.png",
+          "name" : "cwmars_1024_app_icon_v2"
         }
       ],
       "shadow" : {
