@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D200E5CA30CB8E540044C2FC /* HemlockErrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D200E5C930CB8E540044C2FC /* HemlockErrorTests.swift */; };
 		D2029B4F297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */; };
 		D2029B51297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */; };
 		D2029B52297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */; };
@@ -65,6 +66,16 @@
 		D20F1A592B924B7300C76FC0 /* PlaceHold.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D20F1A502B924B7300C76FC0 /* PlaceHold.storyboard */; };
 		D20F1A5A2B924B7300C76FC0 /* PlaceHold.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D20F1A502B924B7300C76FC0 /* PlaceHold.storyboard */; };
 		D20F1A5B2B924B7300C76FC0 /* PlaceHold.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D20F1A502B924B7300C76FC0 /* PlaceHold.storyboard */; };
+		D20FCB2530A2548100E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB2430A2548100E48A5E /* Valet */; };
+		D20FCB2730A254DA00E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB2630A254DA00E48A5E /* Valet */; };
+		D20FCB2930A254E900E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB2830A254E900E48A5E /* Valet */; };
+		D20FCB2B30A254F900E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB2A30A254F900E48A5E /* Valet */; };
+		D20FCB2D30A2550C00E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB2C30A2550C00E48A5E /* Valet */; };
+		D20FCB2F30A2551A00E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB2E30A2551A00E48A5E /* Valet */; };
+		D20FCB3130A2552900E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB3030A2552900E48A5E /* Valet */; };
+		D20FCB3330A2553600E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB3230A2553600E48A5E /* Valet */; };
+		D20FCB3530A2554800E48A5E /* Valet in Frameworks */ = {isa = PBXBuildFile; productRef = D20FCB3430A2554800E48A5E /* Valet */; };
+		D210585D30CC7E2300E8F572 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = D210585C30CC7E2300E8F572 /* AppIcon.icon */; };
 		D21090C624D7243F004FE532 /* MessageMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21090C524D7243F004FE532 /* MessageMap.swift */; };
 		D21090C824D7243F004FE532 /* MessageMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21090C524D7243F004FE532 /* MessageMap.swift */; };
 		D21090C924D7243F004FE532 /* MessageMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21090C524D7243F004FE532 /* MessageMap.swift */; };
@@ -156,10 +167,20 @@
 		D210EC4722B1F24A002FB5E0 /* AcornTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D210EC4522B1F24A002FB5E0 /* AcornTheme.swift */; };
 		D210EC4822B1F24A002FB5E0 /* AcornAppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D210EC4622B1F24A002FB5E0 /* AcornAppConfiguration.swift */; };
 		D210EC4C22B1F331002FB5E0 /* acorn.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D210EC4B22B1F331002FB5E0 /* acorn.xcassets */; };
+		D211A43630A41010004086D4 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D211A43530A41010004086D4 /* ZXingObjC */; };
 		D213904C2C5006BA007C4EFD /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = D213904B2C5006BA007C4EFD /* FirebaseCrashlytics */; };
 		D213904E2C5006C6007C4EFD /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = D213904D2C5006C6007C4EFD /* FirebaseMessaging */; };
 		D21735852F5F5F53002C8046 /* String+Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21735842F5F5F53002C8046 /* String+Tests.swift */; };
 		D21889FB2D29E67200E8A1C3 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = D21889FA2D29E67200E8A1C3 /* FirebaseCrashlytics */; };
+		D219389030A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389130A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389230A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389330A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389430A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389530A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389630A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389730A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
+		D219389830A699A2008EB346 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D219388F30A699A2008EB346 /* Logger.swift */; };
 		D21981F8235BC7BC003AE531 /* CodedValueMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21981F7235BC7BC003AE531 /* CodedValueMap.swift */; };
 		D21981FA235BC7BC003AE531 /* CodedValueMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21981F7235BC7BC003AE531 /* CodedValueMap.swift */; };
 		D21981FB235BC7BC003AE531 /* CodedValueMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D21981F7235BC7BC003AE531 /* CodedValueMap.swift */; };
@@ -295,6 +316,15 @@
 		D234700224E8B71400FF4433 /* UIBarButtonItem+Badge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */; };
 		D234700324E8B71400FF4433 /* UIBarButtonItem+Badge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */; };
 		D234700424E8B71400FF4433 /* UIBarButtonItem+Badge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */; };
+		D236F4BF30CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C030CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C130CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C230CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C330CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C430CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C530CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C630CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
+		D236F4C730CC612E0064CEA0 /* NetworkUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */; };
 		D2385E2C2091400D00FE0C89 /* IDLParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2385E2B2091400D00FE0C89 /* IDLParserTests.swift */; };
 		D2385E2E20914E6C00FE0C89 /* TestData in Resources */ = {isa = PBXBuildFile; fileRef = D2385E2D20914E6B00FE0C89 /* TestData */; };
 		D23A1C9B2EE614CE003A673E /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = D23A1C9A2EE614CE003A673E /* FirebaseAnalyticsCore */; };
@@ -803,6 +833,15 @@
 		D2647872291708AA00B672AC /* custom_strings.json in Resources */ = {isa = PBXBuildFile; fileRef = D2647871291708AA00B672AC /* custom_strings.json */; };
 		D267E4E7210D17F900C56047 /* CopyCount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D267E4E6210D17F900C56047 /* CopyCount.swift */; };
 		D267E4E8210D17F900C56047 /* CopyCount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D267E4E6210D17F900C56047 /* CopyCount.swift */; };
+		D269A6A330A3F18700E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6A230A3F18700E61F64 /* PINRemoteImage */; };
+		D269A6A930A40B7700E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6A830A40B7700E61F64 /* PINRemoteImage */; };
+		D269A6AD30A40B9C00E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6AC30A40B9C00E61F64 /* PINRemoteImage */; };
+		D269A6AF30A40BBA00E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6AE30A40BBA00E61F64 /* PINRemoteImage */; };
+		D269A6B130A40C1200E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6B030A40C1200E61F64 /* PINRemoteImage */; };
+		D269A6B330A40C2700E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6B230A40C2700E61F64 /* PINRemoteImage */; };
+		D269A6B530A40C3500E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6B430A40C3500E61F64 /* PINRemoteImage */; };
+		D269A6B730A40C4000E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6B630A40C4000E61F64 /* PINRemoteImage */; };
+		D269A6B930A40C4B00E61F64 /* PINRemoteImage in Frameworks */ = {isa = PBXBuildFile; productRef = D269A6B830A40C4B00E61F64 /* PINRemoteImage */; };
 		D26A146A20B2029900DDA97C /* Gateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = D26A146920B2029900DDA97C /* Gateway.swift */; };
 		D270C4092091FCAA00D27159 /* IDLParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = D270C4082091FCAA00D27159 /* IDLParser.swift */; };
 		D271862B28CEBE7C0046E9BC /* ScanBarcodeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2816CC628B01AFA0060F688 /* ScanBarcodeViewController.swift */; };
@@ -1127,96 +1166,6 @@
 		D293EC1B297CC33F00C9F1C4 /* Messages.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D293EC12297CC33F00C9F1C4 /* Messages.storyboard */; };
 		D293EC1C297CC33F00C9F1C4 /* Messages.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D293EC12297CC33F00C9F1C4 /* Messages.storyboard */; };
 		D293EC1D297CC33F00C9F1C4 /* Messages.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D293EC12297CC33F00C9F1C4 /* Messages.storyboard */; };
-		D2951DDC2B8FBFF900193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951DDD2B8FBFF900193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951DE02B8FBFF900193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951DE12B8FBFF900193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951DE22B8FBFF900193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951DE32B8FBFF900193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951DE82B8FBFF900193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951DE92B8FBFF900193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951DEC2B8FBFF900193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951DED2B8FBFF900193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951DF52B8FC1D600193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951DF62B8FC1D600193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951DF72B8FC1D600193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951DF82B8FC1D600193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951DF92B8FC1D600193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951DFA2B8FC1D600193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E012B8FC1D600193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951E022B8FC1D600193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E032B8FC1D700193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951E042B8FC1D700193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E1F2B8FC25900193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951E202B8FC25900193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E212B8FC25900193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951E222B8FC25900193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E232B8FC25900193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951E242B8FC25900193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E2B2B8FC25900193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951E2C2B8FC25900193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E2D2B8FC25900193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951E2E2B8FC25900193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E342B8FC27600193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951E352B8FC27600193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E362B8FC27600193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951E372B8FC27600193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E382B8FC27600193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951E392B8FC27600193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E402B8FC27600193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951E412B8FC27600193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E422B8FC27600193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951E432B8FC27700193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E492B8FC28E00193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951E4A2B8FC28E00193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E4B2B8FC28E00193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951E4C2B8FC28E00193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E4D2B8FC28E00193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951E4E2B8FC28E00193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E552B8FC28F00193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951E562B8FC28F00193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E572B8FC28F00193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951E582B8FC28F00193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E5E2B8FC29E00193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951E5F2B8FC29E00193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E602B8FC29E00193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951E612B8FC29E00193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E622B8FC29E00193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951E632B8FC29E00193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E6A2B8FC29E00193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951E6B2B8FC29E00193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E6C2B8FC29F00193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951E6D2B8FC29F00193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E882B8FC2B700193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951E892B8FC2B700193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E8A2B8FC2B700193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951E8B2B8FC2B700193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E8C2B8FC2B700193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951E8D2B8FC2B700193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E942B8FC2B800193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951E952B8FC2B800193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E962B8FC2B800193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951E972B8FC2B800193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E9D2B8FC2C400193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951E9E2B8FC2C400193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951E9F2B8FC2C400193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951EA02B8FC2C500193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EA12B8FC2C500193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951EA22B8FC2C500193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EA92B8FC2C500193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951EAA2B8FC2C500193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EAB2B8FC2C500193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951EAC2B8FC2C500193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EB22B8FC2D300193695 /* PINCache.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; };
-		D2951EB32B8FC2D300193695 /* PINCache.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD52B8FBFF800193695 /* PINCache.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EB42B8FC2D300193695 /* PINOperation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; };
-		D2951EB52B8FC2D300193695 /* PINOperation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD82B8FBFF800193695 /* PINOperation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EB62B8FC2D300193695 /* PINRemoteImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; };
-		D2951EB72B8FC2D300193695 /* PINRemoteImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EBE2B8FC2D400193695 /* Valet.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; };
-		D2951EBF2B8FC2D400193695 /* Valet.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DD42B8FBFF800193695 /* Valet.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		D2951EC02B8FC2D400193695 /* ZXingObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; };
-		D2951EC12B8FC2D400193695 /* ZXingObjC.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		D296EE0C21338030009BDB12 /* CwmarsAppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D296EE092133802F009BDB12 /* CwmarsAppConfiguration.swift */; };
 		D296EE0D21338030009BDB12 /* AppFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = D296EE0A2133802F009BDB12 /* AppFactory.swift */; };
 		D296EE0E21338030009BDB12 /* CwmarsTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D296EE0B21338030009BDB12 /* CwmarsTheme.swift */; };
@@ -1683,6 +1632,7 @@
 		D2E409032BD1F5A900148FD5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D2E409022BD1F5A800148FD5 /* GoogleService-Info.plist */; };
 		D2E409082BD1F72C00148FD5 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = D2E409072BD1F72C00148FD5 /* FirebaseCrashlytics */; };
 		D2E4090A2BD1F72C00148FD5 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = D2E409092BD1F72C00148FD5 /* FirebaseMessaging */; };
+		D2E483E230CCC74600FB3B75 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = D2E483E130CCC74600FB3B75 /* AppIcon.icon */; };
 		D2E7E2FE2F493FE70066D52B /* EvergreenAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */; };
 		D2E7E2FF2F493FE70066D52B /* EvergreenAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */; };
 		D2E7E3002F493FE70066D52B /* EvergreenAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */; };
@@ -1782,6 +1732,14 @@
 		D2F557422EF38E27003BE964 /* UIButton+.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F5573B2EF38E27003BE964 /* UIButton+.swift */; };
 		D2F557432EF38E27003BE964 /* UIButton+.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F5573B2EF38E27003BE964 /* UIButton+.swift */; };
 		D2F557442EF38E27003BE964 /* UIButton+.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F5573B2EF38E27003BE964 /* UIButton+.swift */; };
+		D2F96B8630A4149E002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B8530A4149E002D6894 /* ZXingObjC */; };
+		D2F96B8830A414AB002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B8730A414AB002D6894 /* ZXingObjC */; };
+		D2F96B8A30A414B8002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B8930A414B8002D6894 /* ZXingObjC */; };
+		D2F96B8C30A414C1002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B8B30A414C1002D6894 /* ZXingObjC */; };
+		D2F96B8E30A414CB002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B8D30A414CB002D6894 /* ZXingObjC */; };
+		D2F96B9030A414D5002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B8F30A414D5002D6894 /* ZXingObjC */; };
+		D2F96B9230A414DF002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B9130A414DF002D6894 /* ZXingObjC */; };
+		D2F96B9430A414E9002D6894 /* ZXingObjC in Frameworks */ = {isa = PBXBuildFile; productRef = D2F96B9330A414E9002D6894 /* ZXingObjC */; };
 		D2FABA39300AE2DF002A5B99 /* Toast in Frameworks */ = {isa = PBXBuildFile; productRef = D2FABA38300AE2DF002A5B99 /* Toast */; };
 		D2FABA3B300AE307002A5B99 /* Toast in Frameworks */ = {isa = PBXBuildFile; productRef = D2FABA3A300AE307002A5B99 /* Toast */; };
 		D2FABA3D300AE328002A5B99 /* Toast in Frameworks */ = {isa = PBXBuildFile; productRef = D2FABA3C300AE328002A5B99 /* Toast */; };
@@ -1823,145 +1781,8 @@
 		};
 /* End PBXContainerItemProxy section */
 
-/* Begin PBXCopyFilesBuildPhase section */
-		D2951DF02B8FBFF900193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951DDD2B8FBFF900193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951DE92B8FBFF900193695 /* PINOperation.xcframework in Embed Frameworks */,
-				D2951DE32B8FBFF900193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951DED2B8FBFF900193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951DE12B8FBFF900193695 /* Valet.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951E052B8FC1D700193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951E042B8FC1D700193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951DF62B8FC1D600193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951DFA2B8FC1D600193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951E022B8FC1D600193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951DF82B8FC1D600193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951E2F2B8FC25A00193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951E2E2B8FC25900193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951E202B8FC25900193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951E242B8FC25900193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951E2C2B8FC25900193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951E222B8FC25900193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951E442B8FC27700193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951E432B8FC27700193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951E352B8FC27600193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951E392B8FC27600193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951E412B8FC27600193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951E372B8FC27600193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951E592B8FC28F00193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951E582B8FC28F00193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951E4A2B8FC28E00193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951E4E2B8FC28E00193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951E562B8FC28F00193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951E4C2B8FC28E00193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951E6E2B8FC29F00193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951E6D2B8FC29F00193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951E5F2B8FC29E00193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951E632B8FC29E00193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951E6B2B8FC29E00193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951E612B8FC29E00193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951E982B8FC2B800193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951E972B8FC2B800193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951E892B8FC2B700193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951E8D2B8FC2B700193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951E952B8FC2B800193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951E8B2B8FC2B700193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951EAD2B8FC2C500193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951EAC2B8FC2C500193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951E9E2B8FC2C400193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951EA22B8FC2C500193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951EAA2B8FC2C500193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951EA02B8FC2C500193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D2951EC22B8FC2D400193695 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D2951EC12B8FC2D400193695 /* ZXingObjC.xcframework in Embed Frameworks */,
-				D2951EB32B8FC2D300193695 /* PINCache.xcframework in Embed Frameworks */,
-				D2951EB72B8FC2D300193695 /* PINRemoteImage.xcframework in Embed Frameworks */,
-				D2951EBF2B8FC2D400193695 /* Valet.xcframework in Embed Frameworks */,
-				D2951EB52B8FC2D300193695 /* PINOperation.xcframework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
+		D200E5C930CB8E540044C2FC /* HemlockErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HemlockErrorTests.swift; sourceTree = "<group>"; };
 		D2029B4E297DBEDE000FF4C1 /* MessageDetails.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = MessageDetails.storyboard; sourceTree = "<group>"; };
 		D2029B5A297DBF89000FF4C1 /* MessageDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageDetailsViewController.swift; sourceTree = "<group>"; };
 		D2096E16244BACD800627FF5 /* cwmars-pro.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "cwmars-pro.xcassets"; sourceTree = "<group>"; };
@@ -1979,6 +1800,7 @@
 		D20D14D520B78CD8008F66B0 /* CheckoutsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutsTableViewCell.swift; sourceTree = "<group>"; };
 		D20EE9D72094BC9100AF261D /* MiscTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiscTests.swift; sourceTree = "<group>"; };
 		D20F1A502B924B7300C76FC0 /* PlaceHold.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = PlaceHold.storyboard; path = Source/Scenes/PlaceHold/PlaceHold.storyboard; sourceTree = SOURCE_ROOT; };
+		D210585C30CC7E2300E8F572 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		D21090C524D7243F004FE532 /* MessageMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageMap.swift; sourceTree = "<group>"; };
 		D21090D024D726FA004FE532 /* fail_part_msg_map.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = fail_part_msg_map.json; sourceTree = "<group>"; };
 		D21090D324D7275A004FE532 /* fail_part_msg_map.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = fail_part_msg_map.json; sourceTree = "<group>"; };
@@ -1989,6 +1811,7 @@
 		D210EC4922B1F2D2002FB5E0 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D210EC4B22B1F331002FB5E0 /* acorn.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = acorn.xcassets; sourceTree = "<group>"; };
 		D21735842F5F5F53002C8046 /* String+Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Tests.swift"; sourceTree = "<group>"; };
+		D219388F30A699A2008EB346 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
 		D21981F7235BC7BC003AE531 /* CodedValueMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CodedValueMap.swift; path = Source/Evergreen/CodedValueMap.swift; sourceTree = SOURCE_ROOT; };
 		D21981FF235BCE45003AE531 /* CodedValueMapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodedValueMapTests.swift; sourceTree = "<group>"; };
 		D21FF9B82E706D760058E2D3 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
@@ -2026,11 +1849,12 @@
 		D23398792E3BB64F00CBDAEB /* EvergreenAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvergreenAuthService.swift; sourceTree = "<group>"; };
 		D23398852E3BC3DB00CBDAEB /* Gateway+Async.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Gateway+Async.swift"; sourceTree = "<group>"; };
 		D2346FFA24E8B71400FF4433 /* UIBarButtonItem+Badge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIBarButtonItem+Badge.swift"; sourceTree = "<group>"; };
+		D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkUtils.swift; sourceTree = "<group>"; };
 		D2385E2B2091400D00FE0C89 /* IDLParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDLParserTests.swift; sourceTree = "<group>"; };
 		D2385E2D20914E6B00FE0C89 /* TestData */ = {isa = PBXFileReference; lastKnownFileType = folder; path = TestData; sourceTree = SOURCE_ROOT; };
 		D23C304D20E5C6C800666A2B /* PinesTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinesTheme.swift; sourceTree = "<group>"; };
 		D23C304F20E5C6EA00666A2B /* HemlockTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HemlockTheme.swift; sourceTree = "<group>"; };
-		D23E9FDD23B9200A0030F5C1 /* SageCat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = SageCat.app; path = sagecat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D23E9FDD23B9200A0030F5C1 /* sagecat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = sagecat.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D23E9FE823B923B80030F5C1 /* AppFactory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppFactory.swift; sourceTree = "<group>"; };
 		D23E9FE923B923B80030F5C1 /* SagecatAppBehavior.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SagecatAppBehavior.swift; sourceTree = "<group>"; };
 		D23E9FEA23B923B80030F5C1 /* SagecatAppConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SagecatAppConfiguration.swift; sourceTree = "<group>"; };
@@ -2044,7 +1868,7 @@
 		D246290C273732DC000DC659 /* BookBagsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookBagsViewController.swift; sourceTree = "<group>"; };
 		D246990320A9D80E0006DFF9 /* MainListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainListViewController.swift; sourceTree = "<group>"; };
 		D246990520AA5C620006DFF9 /* MainTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTableViewCell.swift; sourceTree = "<group>"; };
-		D2477C2B24785A6B00FD4CF6 /* Evergreen Indiana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "Evergreen Indiana.app"; path = indiana.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2477C2B24785A6B00FD4CF6 /* indiana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = indiana.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2477C2C24785A6C00FD4CF6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D2477C2F24786CCE00FD4CF6 /* AppFactory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppFactory.swift; sourceTree = "<group>"; };
 		D2477C3024786CCF00FD4CF6 /* IndianaTheme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = IndianaTheme.swift; sourceTree = "<group>"; };
@@ -2071,7 +1895,7 @@
 		D2540DF12B9F8F3B0063B0C5 /* acorn-pro.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "acorn-pro.xcassets"; sourceTree = "<group>"; };
 		D2562FB020CDD3080072F750 /* FinesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinesViewController.swift; sourceTree = "<group>"; };
 		D2562FB220CDE9CE0072F750 /* UIViewController+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+.swift"; sourceTree = "<group>"; };
-		D2572B1F24AD7755000BA698 /* Missouri Evergreen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "Missouri Evergreen.app"; path = mo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2572B1F24AD7755000BA698 /* mo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2572B2024AD7755000BA698 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D2572B2224AD7A13000BA698 /* MoAppConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MoAppConfiguration.swift; sourceTree = "<group>"; };
 		D2572B2324AD7A13000BA698 /* AppFactory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppFactory.swift; sourceTree = "<group>"; };
@@ -2083,7 +1907,7 @@
 		D25D97212E38412400DBFD65 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		D25D97282E3963C100DBFD65 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		D25D972F2E3984BB00DBFD65 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		D25EECCF28A1E8310090F108 /* OWWL.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = OWWL.app; path = owwl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D25EECCF28A1E8310090F108 /* owwl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = owwl.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D25EECD028A1E8310090F108 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D25EECD228A1EB2D0090F108 /* OwwlAppBehavior.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OwwlAppBehavior.swift; sourceTree = "<group>"; };
 		D25EECD328A1EB2D0090F108 /* AppFactory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppFactory.swift; sourceTree = "<group>"; };
@@ -2131,7 +1955,7 @@
 		D2844F142D0A1B02000F7E2A /* grid-icons.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "grid-icons.xcassets"; sourceTree = "<group>"; };
 		D2861B452E514BDA00C61AD9 /* PatronChargeRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatronChargeRecord.swift; sourceTree = "<group>"; };
 		D2861B512E51593F00C61AD9 /* AsyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncTests.swift; sourceTree = "<group>"; };
-		D287D4F8207AEF2B001AF644 /* PINES.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = PINES.app; path = pines.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D287D4F8207AEF2B001AF644 /* pines.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pines.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D287D4FB207AEF2B001AF644 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		D287D4FD207AEF2B001AF644 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
 		D287D500207AEF2B001AF644 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainList.storyboard; sourceTree = "<group>"; };
@@ -2164,12 +1988,6 @@
 		D2931AA9272DE83200CBA5AA /* BookBag.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BookBag.swift; sourceTree = "<group>"; };
 		D2931AB6272DF49A00CBA5AA /* BookBagTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BookBagTests.swift; sourceTree = "<group>"; };
 		D293EC12297CC33F00C9F1C4 /* Messages.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Messages.storyboard; sourceTree = "<group>"; };
-		D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = PINRemoteImage.xcframework; path = Carthage/Build/PINRemoteImage.xcframework; sourceTree = "<group>"; };
-		D2951DD42B8FBFF800193695 /* Valet.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Valet.xcframework; path = Carthage/Build/Valet.xcframework; sourceTree = "<group>"; };
-		D2951DD52B8FBFF800193695 /* PINCache.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = PINCache.xcframework; path = Carthage/Build/PINCache.xcframework; sourceTree = "<group>"; };
-		D2951DD82B8FBFF800193695 /* PINOperation.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = PINOperation.xcframework; path = Carthage/Build/PINOperation.xcframework; sourceTree = "<group>"; };
-		D2951DD92B8FBFF800193695 /* ToastSwiftFramework.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = ToastSwiftFramework.xcframework; path = Carthage/Build/ToastSwiftFramework.xcframework; sourceTree = "<group>"; };
-		D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = ZXingObjC.xcframework; path = Carthage/Build/ZXingObjC.xcframework; sourceTree = "<group>"; };
 		D296EE092133802F009BDB12 /* CwmarsAppConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CwmarsAppConfiguration.swift; sourceTree = "<group>"; };
 		D296EE0A2133802F009BDB12 /* AppFactory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppFactory.swift; sourceTree = "<group>"; };
 		D296EE0B21338030009BDB12 /* CwmarsTheme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CwmarsTheme.swift; sourceTree = "<group>"; };
@@ -2211,7 +2029,7 @@
 		D2BB66B0297CA2BE007E19E7 /* MessagesViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MessagesViewController.swift; sourceTree = "<group>"; };
 		D2BBA99720F19CA400B25146 /* OrganizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizationTests.swift; sourceTree = "<group>"; };
 		D2BCFCB92210D6EC00EE0C90 /* OptionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptionsViewController.swift; sourceTree = "<group>"; };
-		D2BDA67F22D176BD00D9B60C /* NOBLE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = NOBLE.app; path = noble.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2BDA67F22D176BD00D9B60C /* noble.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = noble.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2BDA68022D176BD00D9B60C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D2BDA69622D17A8400D9B60C /* noble.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = noble.xcassets; sourceTree = "<group>"; };
 		D2BDA69822D17A9000D9B60C /* NobleTheme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NobleTheme.swift; sourceTree = "<group>"; };
@@ -2252,6 +2070,7 @@
 		D2E3B2D12E526BAD00EBFCF0 /* EvergreenCircService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvergreenCircService.swift; sourceTree = "<group>"; };
 		D2E409022BD1F5A800148FD5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		D2E4090B2BD310AE00148FD5 /* pines.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = pines.entitlements; sourceTree = "<group>"; };
+		D2E483E130CCC74600FB3B75 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		D2E7E2FD2F493FE70066D52B /* EvergreenAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvergreenAccount.swift; sourceTree = "<group>"; };
 		D2E7E3072F4943BB0066D52B /* SMSCarrier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMSCarrier.swift; sourceTree = "<group>"; };
 		D2E7E3112F4A28350066D52B /* Collection+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Collection+.swift"; sourceTree = "<group>"; };
@@ -2283,16 +2102,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D269A6A930A40B7700E61F64 /* PINRemoteImage in Frameworks */,
 				D2FABA39300AE2DF002A5B99 /* Toast in Frameworks */,
+				D20FCB2730A254DA00E48A5E /* Valet in Frameworks */,
 				D213904E2C5006C6007C4EFD /* FirebaseMessaging in Frameworks */,
-				D2951E032B8FC1D700193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951DF52B8FC1D600193695 /* PINCache.xcframework in Frameworks */,
-				D2951DF92B8FC1D600193695 /* PINRemoteImage.xcframework in Frameworks */,
 				D213904C2C5006BA007C4EFD /* FirebaseCrashlytics in Frameworks */,
 				D26407BA2F85BB9400C68CE6 /* Alamofire in Frameworks */,
-				D2951E012B8FC1D600193695 /* Valet.xcframework in Frameworks */,
 				D23A1CA92EE615A5003A673E /* FirebaseAnalyticsCore in Frameworks */,
-				D2951DF72B8FC1D600193695 /* PINOperation.xcframework in Frameworks */,
+				D2F96B8630A4149E002D6894 /* ZXingObjC in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2301,14 +2118,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				D26407C82F85BC0000C68CE6 /* Alamofire in Frameworks */,
-				D2951EC02B8FC2D400193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951EB22B8FC2D300193695 /* PINCache.xcframework in Frameworks */,
 				D2FABA49300AE38A002A5B99 /* Toast in Frameworks */,
-				D2951EB62B8FC2D300193695 /* PINRemoteImage.xcframework in Frameworks */,
+				D269A6B130A40C1200E61F64 /* PINRemoteImage in Frameworks */,
 				D25D972D2E39644C00DBFD65 /* FirebaseCrashlytics in Frameworks */,
+				D2F96B9430A414E9002D6894 /* ZXingObjC in Frameworks */,
+				D20FCB3530A2554800E48A5E /* Valet in Frameworks */,
 				D23A1C9D2EE6152C003A673E /* FirebaseAnalyticsCore in Frameworks */,
-				D2951EBE2B8FC2D400193695 /* Valet.xcframework in Frameworks */,
-				D2951EB42B8FC2D300193695 /* PINOperation.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2317,14 +2132,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				D26407C02F85BBC100C68CE6 /* Alamofire in Frameworks */,
-				D2951E422B8FC27600193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951E342B8FC27600193695 /* PINCache.xcframework in Frameworks */,
 				D2FABA3F300AE33F002A5B99 /* Toast in Frameworks */,
-				D2951E382B8FC27600193695 /* PINRemoteImage.xcframework in Frameworks */,
+				D269A6B930A40C4B00E61F64 /* PINRemoteImage in Frameworks */,
 				D25D97262E38418700DBFD65 /* FirebaseCrashlytics in Frameworks */,
+				D2F96B8A30A414B8002D6894 /* ZXingObjC in Frameworks */,
+				D20FCB2D30A2550C00E48A5E /* Valet in Frameworks */,
 				D23A1CA52EE61586003A673E /* FirebaseAnalyticsCore in Frameworks */,
-				D2951E402B8FC27600193695 /* Valet.xcframework in Frameworks */,
-				D2951E362B8FC27600193695 /* PINOperation.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2333,14 +2146,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				D26407C22F85BBD000C68CE6 /* Alamofire in Frameworks */,
-				D2951E572B8FC28F00193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951E492B8FC28E00193695 /* PINCache.xcframework in Frameworks */,
 				D2FABA41300AE356002A5B99 /* Toast in Frameworks */,
-				D2951E4D2B8FC28E00193695 /* PINRemoteImage.xcframework in Frameworks */,
+				D269A6B730A40C4000E61F64 /* PINRemoteImage in Frameworks */,
 				D22A7FF62D680B60003C5F20 /* FirebaseCrashlytics in Frameworks */,
+				D2F96B8C30A414C1002D6894 /* ZXingObjC in Frameworks */,
+				D20FCB2F30A2551A00E48A5E /* Valet in Frameworks */,
 				D23A1CA32EE61578003A673E /* FirebaseAnalyticsCore in Frameworks */,
-				D2951E552B8FC28F00193695 /* Valet.xcframework in Frameworks */,
-				D2951E4B2B8FC28E00193695 /* PINOperation.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2349,14 +2160,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				D26407C62F85BBED00C68CE6 /* Alamofire in Frameworks */,
-				D2951E962B8FC2B800193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951E882B8FC2B700193695 /* PINCache.xcframework in Frameworks */,
 				D2FABA45300AE372002A5B99 /* Toast in Frameworks */,
-				D2951E8C2B8FC2B700193695 /* PINRemoteImage.xcframework in Frameworks */,
+				D269A6B330A40C2700E61F64 /* PINRemoteImage in Frameworks */,
 				D25D97342E39855300DBFD65 /* FirebaseCrashlytics in Frameworks */,
+				D2F96B9030A414D5002D6894 /* ZXingObjC in Frameworks */,
+				D20FCB3330A2553600E48A5E /* Valet in Frameworks */,
 				D23A1C9F2EE61551003A673E /* FirebaseAnalyticsCore in Frameworks */,
-				D2951E942B8FC2B800193695 /* Valet.xcframework in Frameworks */,
-				D2951E8A2B8FC2B700193695 /* PINOperation.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2365,14 +2174,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				D26407BC2F85BBA300C68CE6 /* Alamofire in Frameworks */,
-				D2951DDC2B8FBFF900193695 /* PINRemoteImage.xcframework in Frameworks */,
-				D2951DE82B8FBFF900193695 /* PINOperation.xcframework in Frameworks */,
+				D269A6A330A3F18700E61F64 /* PINRemoteImage in Frameworks */,
 				D2FABA3B300AE307002A5B99 /* Toast in Frameworks */,
 				D21889FB2D29E67200E8A1C3 /* FirebaseCrashlytics in Frameworks */,
 				D23A1CA72EE6159A003A673E /* FirebaseAnalyticsCore in Frameworks */,
-				D2951DE22B8FBFF900193695 /* PINCache.xcframework in Frameworks */,
-				D2951DEC2B8FBFF900193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951DE02B8FBFF900193695 /* Valet.xcframework in Frameworks */,
+				D20FCB2930A254E900E48A5E /* Valet in Frameworks */,
+				D211A43630A41010004086D4 /* ZXingObjC in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2380,13 +2187,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D2951E2D2B8FC25900193695 /* ZXingObjC.xcframework in Frameworks */,
+				D20FCB2B30A254F900E48A5E /* Valet in Frameworks */,
+				D2F96B8830A414AB002D6894 /* ZXingObjC in Frameworks */,
 				D26407BE2F85BBB000C68CE6 /* Alamofire in Frameworks */,
-				D2951E1F2B8FC25900193695 /* PINCache.xcframework in Frameworks */,
-				D2951E232B8FC25900193695 /* PINRemoteImage.xcframework in Frameworks */,
-				D2951E2B2B8FC25900193695 /* Valet.xcframework in Frameworks */,
+				D269A6AD30A40B9C00E61F64 /* PINRemoteImage in Frameworks */,
 				D2FABA3D300AE328002A5B99 /* Toast in Frameworks */,
-				D2951E212B8FC25900193695 /* PINOperation.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2394,16 +2199,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D20FCB2530A2548100E48A5E /* Valet in Frameworks */,
 				D2E4090A2BD1F72C00148FD5 /* FirebaseMessaging in Frameworks */,
-				D2951EAB2B8FC2C500193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951E9D2B8FC2C400193695 /* PINCache.xcframework in Frameworks */,
-				D2951EA12B8FC2C500193695 /* PINRemoteImage.xcframework in Frameworks */,
 				D2E409082BD1F72C00148FD5 /* FirebaseCrashlytics in Frameworks */,
+				D269A6AF30A40BBA00E61F64 /* PINRemoteImage in Frameworks */,
 				D26407B82F85BB5600C68CE6 /* Alamofire in Frameworks */,
-				D2951EA92B8FC2C500193695 /* Valet.xcframework in Frameworks */,
 				D23A1C9B2EE614CE003A673E /* FirebaseAnalyticsCore in Frameworks */,
 				D2FABA47300AE37D002A5B99 /* Toast in Frameworks */,
-				D2951E9F2B8FC2C400193695 /* PINOperation.xcframework in Frameworks */,
+				D2F96B9230A414DF002D6894 /* ZXingObjC in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2419,21 +2222,19 @@
 			buildActionMask = 2147483647;
 			files = (
 				D26407C42F85BBDE00C68CE6 /* Alamofire in Frameworks */,
-				D2951E6C2B8FC29F00193695 /* ZXingObjC.xcframework in Frameworks */,
-				D2951E5E2B8FC29E00193695 /* PINCache.xcframework in Frameworks */,
 				D2FABA43300AE363002A5B99 /* Toast in Frameworks */,
-				D2951E622B8FC29E00193695 /* PINRemoteImage.xcframework in Frameworks */,
+				D269A6B530A40C3500E61F64 /* PINRemoteImage in Frameworks */,
 				D2C7F2E12CB1FDE300CA46B0 /* FirebaseCrashlytics in Frameworks */,
+				D2F96B8E30A414CB002D6894 /* ZXingObjC in Frameworks */,
+				D20FCB3130A2552900E48A5E /* Valet in Frameworks */,
 				D23A1CA12EE6156B003A673E /* FirebaseAnalyticsCore in Frameworks */,
-				D2951E6A2B8FC29E00193695 /* Valet.xcframework in Frameworks */,
-				D2951E602B8FC29E00193695 /* PINOperation.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		D2096E15244BAC2000627FF5 /* Pro */ = {
+		D2096E15244BAC2000627FF5 /* Assets/Pro */ = {
 			isa = PBXGroup;
 			children = (
 				D2096E16244BACD800627FF5 /* cwmars-pro.xcassets */,
@@ -2605,6 +2406,8 @@
 				D24C392F254B9FA400ECAE64 /* URLRequest+.swift */,
 				D2CF924122471D210009C06A /* Utils.swift */,
 				D2DE83EB20F5AC280027FAA1 /* XUtils.swift */,
+				D219388F30A699A2008EB346 /* Logger.swift */,
+				D236F4BE30CC612E0064CEA0 /* NetworkUtils.swift */,
 			);
 			path = Utils;
 			sourceTree = "<group>";
@@ -2623,6 +2426,7 @@
 				D259671824511CA90076267D /* UtilsTests.swift */,
 				D27889452F8DA538001CA1DF /* TokenStoreTests.swift */,
 				D2798CA5305ADD2F001C4BB5 /* Collection+Tests.swift */,
+				D200E5C930CB8E540044C2FC /* HemlockErrorTests.swift */,
 			);
 			path = Utils;
 			sourceTree = "<group>";
@@ -2691,12 +2495,6 @@
 		D231B52520815EAC00478D25 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				D2951DD52B8FBFF800193695 /* PINCache.xcframework */,
-				D2951DD82B8FBFF800193695 /* PINOperation.xcframework */,
-				D2951DD22B8FBFF800193695 /* PINRemoteImage.xcframework */,
-				D2951DD92B8FBFF800193695 /* ToastSwiftFramework.xcframework */,
-				D2951DD42B8FBFF800193695 /* Valet.xcframework */,
-				D2951DDA2B8FBFF800193695 /* ZXingObjC.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -2766,6 +2564,7 @@
 			isa = PBXGroup;
 			children = (
 				D2647871291708AA00B672AC /* custom_strings.json */,
+				D210585C30CC7E2300E8F572 /* AppIcon.icon */,
 				D25EECD328A1EB2D0090F108 /* AppFactory.swift */,
 				D25EECD228A1EB2D0090F108 /* OwwlAppBehavior.swift */,
 				D25EECD628A1EB2D0090F108 /* OwwlAppConfiguration.swift */,
@@ -2780,6 +2579,7 @@
 		D276DAE521336B9F007FAA31 /* cwmars_app */ = {
 			isa = PBXGroup;
 			children = (
+				D2E483E130CCC74600FB3B75 /* AppIcon.icon */,
 				D2F557392EF380EE003BE964 /* custom_strings.json */,
 				D296EE0A2133802F009BDB12 /* AppFactory.swift */,
 				D296EE092133802F009BDB12 /* CwmarsAppConfiguration.swift */,
@@ -2886,7 +2686,7 @@
 				D287D50F207AEF2D001AF644 /* Tests */,
 				D287D4F9207AEF2B001AF644 /* Products */,
 				D231B52520815EAC00478D25 /* Frameworks */,
-				D2096E15244BAC2000627FF5 /* Pro */,
+				D2096E15244BAC2000627FF5 /* Assets/Pro */,
 				D22D02612083CDF700DC1F5B /* ZX-Bridging-Header.h */,
 				D2A6C584221F1617007BAE6B /* ZXMultiFormatWriter+SafeEncode.h */,
 				D2A6C57F221F157D007BAE6B /* ZXMultiFormatWriter+SafeEncode.m */,
@@ -2896,16 +2696,16 @@
 		D287D4F9207AEF2B001AF644 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D287D4F8207AEF2B001AF644 /* PINES.app */,
+				D287D4F8207AEF2B001AF644 /* pines.app */,
 				D287D50C207AEF2D001AF644 /* HemlockTests.xctest */,
 				D279910A20DDD473003B451E /* Hemlock.app */,
 				D276DAE221336B20007FAA31 /* cwmars.app */,
 				D210EC3622B1EE55002FB5E0 /* acorn.app */,
-				D2BDA67F22D176BD00D9B60C /* NOBLE.app */,
-				D23E9FDD23B9200A0030F5C1 /* SageCat.app */,
-				D2477C2B24785A6B00FD4CF6 /* Evergreen Indiana.app */,
-				D2572B1F24AD7755000BA698 /* Missouri Evergreen.app */,
-				D25EECCF28A1E8310090F108 /* OWWL.app */,
+				D2BDA67F22D176BD00D9B60C /* noble.app */,
+				D23E9FDD23B9200A0030F5C1 /* sagecat.app */,
+				D2477C2B24785A6B00FD4CF6 /* indiana.app */,
+				D2572B1F24AD7755000BA698 /* mo.app */,
+				D25EECCF28A1E8310090F108 /* owwl.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -3163,7 +2963,6 @@
 				D210EBC722B1EE55002FB5E0 /* Sources */,
 				D210EC1622B1EE55002FB5E0 /* Frameworks */,
 				D210EC2122B1EE55002FB5E0 /* Resources */,
-				D2951E052B8FC1D700193695 /* Embed Frameworks */,
 				D29243E72C4FFF4B005833C7 /* ShellScript */,
 			);
 			buildRules = (
@@ -3177,6 +2976,9 @@
 				D23A1CA82EE615A5003A673E /* FirebaseAnalyticsCore */,
 				D26407B92F85BB9400C68CE6 /* Alamofire */,
 				D2FABA38300AE2DF002A5B99 /* Toast */,
+				D20FCB2630A254DA00E48A5E /* Valet */,
+				D269A6A830A40B7700E61F64 /* PINRemoteImage */,
+				D2F96B8530A4149E002D6894 /* ZXingObjC */,
 			);
 			productName = Hemlock;
 			productReference = D210EC3622B1EE55002FB5E0 /* acorn.app */;
@@ -3189,7 +2991,6 @@
 				D23E9F6A23B9200A0030F5C1 /* Sources */,
 				D23E9FBE23B9200A0030F5C1 /* Frameworks */,
 				D23E9FC923B9200A0030F5C1 /* Resources */,
-				D2951EC22B8FC2D400193695 /* Embed Frameworks */,
 				D25D972E2E3964A600DBFD65 /* ShellScript */,
 			);
 			buildRules = (
@@ -3198,7 +2999,7 @@
 			);
 			name = sagecat;
 			productName = Hemlock;
-			productReference = D23E9FDD23B9200A0030F5C1 /* SageCat.app */;
+			productReference = D23E9FDD23B9200A0030F5C1 /* sagecat.app */;
 			productType = "com.apple.product-type.application";
 		};
 		D2477BB524785A6B00FD4CF6 /* indiana */ = {
@@ -3208,7 +3009,6 @@
 				D2477BB624785A6B00FD4CF6 /* Sources */,
 				D2477C0C24785A6B00FD4CF6 /* Frameworks */,
 				D2477C1724785A6B00FD4CF6 /* Resources */,
-				D2951E442B8FC27700193695 /* Embed Frameworks */,
 				D25D97272E38424700DBFD65 /* ShellScript */,
 			);
 			buildRules = (
@@ -3217,7 +3017,7 @@
 			);
 			name = indiana;
 			productName = Hemlock;
-			productReference = D2477C2B24785A6B00FD4CF6 /* Evergreen Indiana.app */;
+			productReference = D2477C2B24785A6B00FD4CF6 /* indiana.app */;
 			productType = "com.apple.product-type.application";
 		};
 		D2572AA524AD7755000BA698 /* mo */ = {
@@ -3227,7 +3027,6 @@
 				D2572AA624AD7755000BA698 /* Sources */,
 				D2572AFF24AD7755000BA698 /* Frameworks */,
 				D2572B0A24AD7755000BA698 /* Resources */,
-				D2951E592B8FC28F00193695 /* Embed Frameworks */,
 				D22A7FF72D680BFD003C5F20 /* ShellScript */,
 			);
 			buildRules = (
@@ -3236,7 +3035,7 @@
 			);
 			name = mo;
 			productName = Hemlock;
-			productReference = D2572B1F24AD7755000BA698 /* Missouri Evergreen.app */;
+			productReference = D2572B1F24AD7755000BA698 /* mo.app */;
 			productType = "com.apple.product-type.application";
 		};
 		D25EEC4828A1E8310090F108 /* owwl */ = {
@@ -3246,7 +3045,6 @@
 				D25EEC4928A1E8310090F108 /* Sources */,
 				D25EECAA28A1E8310090F108 /* Frameworks */,
 				D25EECB528A1E8310090F108 /* Resources */,
-				D2951E982B8FC2B800193695 /* Embed Frameworks */,
 				D25D97352E39858900DBFD65 /* ShellScript */,
 			);
 			buildRules = (
@@ -3255,7 +3053,7 @@
 			);
 			name = owwl;
 			productName = Hemlock;
-			productReference = D25EECCF28A1E8310090F108 /* OWWL.app */;
+			productReference = D25EECCF28A1E8310090F108 /* owwl.app */;
 			productType = "com.apple.product-type.application";
 		};
 		D276DA8321336B20007FAA31 /* cwmars */ = {
@@ -3265,7 +3063,6 @@
 				D276DA8421336B20007FAA31 /* Sources */,
 				D276DAC721336B20007FAA31 /* Frameworks */,
 				D276DAD121336B20007FAA31 /* Resources */,
-				D2951DF02B8FBFF900193695 /* Embed Frameworks */,
 				D290A4012D29E37500A08A6E /* ShellScript */,
 			);
 			buildRules = (
@@ -3278,6 +3075,9 @@
 				D23A1CA62EE6159A003A673E /* FirebaseAnalyticsCore */,
 				D26407BB2F85BBA300C68CE6 /* Alamofire */,
 				D2FABA3A300AE307002A5B99 /* Toast */,
+				D20FCB2830A254E900E48A5E /* Valet */,
+				D269A6A230A3F18700E61F64 /* PINRemoteImage */,
+				D211A43530A41010004086D4 /* ZXingObjC */,
 			);
 			productName = Hemlock;
 			productReference = D276DAE221336B20007FAA31 /* cwmars.app */;
@@ -3290,7 +3090,6 @@
 				D27990CB20DDD473003B451E /* Sources */,
 				D27990F120DDD473003B451E /* Frameworks */,
 				D27990FA20DDD473003B451E /* Resources */,
-				D2951E2F2B8FC25A00193695 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -3308,7 +3107,6 @@
 				D287D4F4207AEF2B001AF644 /* Sources */,
 				D287D4F5207AEF2B001AF644 /* Frameworks */,
 				D287D4F6207AEF2B001AF644 /* Resources */,
-				D2951EAD2B8FC2C500193695 /* Embed Frameworks */,
 				D231C76C2BD2BF3D00440D9D /* ShellScript */,
 			);
 			buildRules = (
@@ -3322,9 +3120,12 @@
 				D23A1C9A2EE614CE003A673E /* FirebaseAnalyticsCore */,
 				D26407B72F85BB5600C68CE6 /* Alamofire */,
 				D2FABA46300AE37D002A5B99 /* Toast */,
+				D20FCB2430A2548100E48A5E /* Valet */,
+				D269A6AE30A40BBA00E61F64 /* PINRemoteImage */,
+				D2F96B9130A414DF002D6894 /* ZXingObjC */,
 			);
 			productName = Hemlock;
-			productReference = D287D4F8207AEF2B001AF644 /* PINES.app */;
+			productReference = D287D4F8207AEF2B001AF644 /* pines.app */;
 			productType = "com.apple.product-type.application";
 		};
 		D287D50B207AEF2D001AF644 /* HemlockTests */ = {
@@ -3353,7 +3154,6 @@
 				D2BDA60A22D176BD00D9B60C /* Sources */,
 				D2BDA65F22D176BD00D9B60C /* Frameworks */,
 				D2BDA66A22D176BD00D9B60C /* Resources */,
-				D2951E6E2B8FC29F00193695 /* Embed Frameworks */,
 				D2B2B2052D0DD613003816F1 /* ShellScript */,
 			);
 			buildRules = (
@@ -3366,9 +3166,12 @@
 				D23A1CA02EE6156B003A673E /* FirebaseAnalyticsCore */,
 				D26407C32F85BBDE00C68CE6 /* Alamofire */,
 				D2FABA42300AE363002A5B99 /* Toast */,
+				D20FCB3030A2552900E48A5E /* Valet */,
+				D269A6B430A40C3500E61F64 /* PINRemoteImage */,
+				D2F96B8D30A414CB002D6894 /* ZXingObjC */,
 			);
 			productName = Hemlock;
-			productReference = D2BDA67F22D176BD00D9B60C /* NOBLE.app */;
+			productReference = D2BDA67F22D176BD00D9B60C /* noble.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -3412,6 +3215,9 @@
 				D2E409042BD1F72C00148FD5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 				D26407B62F85BB5600C68CE6 /* XCRemoteSwiftPackageReference "Alamofire" */,
 				D2FABA37300AE2DF002A5B99 /* XCRemoteSwiftPackageReference "Toast-Swift" */,
+				D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */,
+				D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */,
+				D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */,
 			);
 			productRefGroup = D287D4F9207AEF2B001AF644 /* Products */;
 			projectDirPath = "";
@@ -3597,6 +3403,7 @@
 				D25EECB828A1E8310090F108 /* LICENSE.txt in Resources */,
 				D25EECB928A1E8310090F108 /* Holds.storyboard in Resources */,
 				D25EECBA28A1E8310090F108 /* BookBagDetails.storyboard in Resources */,
+				D210585D30CC7E2300E8F572 /* AppIcon.icon in Resources */,
 				D293EC1B297CC33F00C9F1C4 /* Messages.storyboard in Resources */,
 				D2D074A82E75CD12003DFCCF /* PrivacyInfo.xcprivacy in Resources */,
 				D2EA311D2B3F50FE004CEF6E /* History.storyboard in Resources */,
@@ -3650,6 +3457,7 @@
 				D290A4032D29E52E00A08A6E /* GoogleService-Info.plist in Resources */,
 				D2029B51297DBEDE000FF4C1 /* MessageDetails.storyboard in Resources */,
 				D2F3537429D0F09800494763 /* Results.storyboard in Resources */,
+				D2E483E230CCC74600FB3B75 /* AppIcon.icon in Resources */,
 				D276DAD721336B20007FAA31 /* CopyInfo.storyboard in Resources */,
 				D23371102A6C78830080294F /* Login.storyboard in Resources */,
 				D276DAD821336B20007FAA31 /* Search.storyboard in Resources */,
@@ -4036,6 +3844,7 @@
 				D2029B5B297DBF89000FF4C1 /* MessageDetailsViewController.swift in Sources */,
 				D2931A9F272DE56500CBA5AA /* BookBagItem.swift in Sources */,
 				D23398742E3BB3EA00CBDAEB /* LoaderService.swift in Sources */,
+				D236F4C730CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2C3005E2E3E660A0082C308 /* EvergreenUserService.swift in Sources */,
 				D210EBE422B1EE55002FB5E0 /* GatewayResponse.swift in Sources */,
 				D2BB66B1297CA2BF007E19E7 /* MessagesTableViewCell.swift in Sources */,
@@ -4082,6 +3891,7 @@
 				D2E7E3132F4A28350066D52B /* Collection+.swift in Sources */,
 				D24D491329D0B3E200EB9C8A /* ResultsViewController.swift in Sources */,
 				D2D074A32E74D4A9003DFCCF /* PickOneOption.swift in Sources */,
+				D219389830A699A2008EB346 /* Logger.swift in Sources */,
 				D2C300592E3E65AB0082C308 /* UserService.swift in Sources */,
 				D210EBFF22B1EE55002FB5E0 /* EvergreenCopyLocationCounts.swift in Sources */,
 				D21090C624D7243F004FE532 /* MessageMap.swift in Sources */,
@@ -4149,6 +3959,7 @@
 				D27D87C12E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D246290A273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE784C2F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C330CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492929D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D23E9F6C23B9200A0030F5C1 /* LoginViewController.swift in Sources */,
 				D23E9F7023B9200A0030F5C1 /* UIColor+.swift in Sources */,
@@ -4290,6 +4101,7 @@
 				D2EBBB702ECBD2AB00A1C961 /* EvergreenSearchService.swift in Sources */,
 				D2C300202E3C02220082C308 /* GatewayResponse+.swift in Sources */,
 				D299069B2E73130500A3E0E2 /* PersistableOption.swift in Sources */,
+				D219389130A699A2008EB346 /* Logger.swift in Sources */,
 				D2E3B2DA2E526BAD00EBFCF0 /* EvergreenCircService.swift in Sources */,
 				D23E9FBC23B9200A0030F5C1 /* Account.swift in Sources */,
 				D27889392F8D9AF7001CA1DF /* Data+base64url.swift in Sources */,
@@ -4305,6 +4117,7 @@
 				D27D87C02E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D2462906273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE784E2F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C130CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492329D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D2477BB824785A6B00FD4CF6 /* LoginViewController.swift in Sources */,
 				D2477BBC24785A6B00FD4CF6 /* UIColor+.swift in Sources */,
@@ -4446,6 +4259,7 @@
 				D2EBBB742ECBD2AB00A1C961 /* EvergreenSearchService.swift in Sources */,
 				D2C300252E3C02220082C308 /* GatewayResponse+.swift in Sources */,
 				D29906992E73130500A3E0E2 /* PersistableOption.swift in Sources */,
+				D219389230A699A2008EB346 /* Logger.swift in Sources */,
 				D2E3B2D42E526BAD00EBFCF0 /* EvergreenCircService.swift in Sources */,
 				D2477C0B24785A6B00FD4CF6 /* Account.swift in Sources */,
 				D27889382F8D9AF7001CA1DF /* Data+base64url.swift in Sources */,
@@ -4461,6 +4275,7 @@
 				D27D87C62E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D246290B273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE784F2F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C630CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492429D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D2572AA824AD7755000BA698 /* LoginViewController.swift in Sources */,
 				D2572AAC24AD7755000BA698 /* UIColor+.swift in Sources */,
@@ -4602,6 +4417,7 @@
 				D2EBBB762ECBD2AB00A1C961 /* EvergreenSearchService.swift in Sources */,
 				D2C300212E3C02220082C308 /* GatewayResponse+.swift in Sources */,
 				D29906962E73130500A3E0E2 /* PersistableOption.swift in Sources */,
+				D219389630A699A2008EB346 /* Logger.swift in Sources */,
 				D2E3B2DC2E526BAD00EBFCF0 /* EvergreenCircService.swift in Sources */,
 				D2572AFE24AD7755000BA698 /* Account.swift in Sources */,
 				D27889342F8D9AF7001CA1DF /* Data+base64url.swift in Sources */,
@@ -4617,6 +4433,7 @@
 				D27D87C82E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D25EEC4B28A1E8310090F108 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE78522F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C430CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492729D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				D25EEC4C28A1E8310090F108 /* LoginViewController.swift in Sources */,
 				D25EEC4F28A1E8310090F108 /* UIColor+.swift in Sources */,
@@ -4758,6 +4575,7 @@
 				D2EBBB732ECBD2AB00A1C961 /* EvergreenSearchService.swift in Sources */,
 				D2C300262E3C02220082C308 /* GatewayResponse+.swift in Sources */,
 				D299069C2E73130500A3E0E2 /* PersistableOption.swift in Sources */,
+				D219389730A699A2008EB346 /* Logger.swift in Sources */,
 				D2E3B2D82E526BAD00EBFCF0 /* EvergreenCircService.swift in Sources */,
 				D25EECA928A1E8310090F108 /* Account.swift in Sources */,
 				D27889352F8D9AF7001CA1DF /* Data+base64url.swift in Sources */,
@@ -4791,6 +4609,7 @@
 				D276DA9121336B20007FAA31 /* MainTableViewCell.swift in Sources */,
 				D296EE0D21338030009BDB12 /* AppFactory.swift in Sources */,
 				D276DA9221336B20007FAA31 /* EvergreenHoldRecord.swift in Sources */,
+				D236F4C030CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2483F382E5923C100D850CA /* EvergreenAsync.swift in Sources */,
 				D21981FA235BC7BC003AE531 /* CodedValueMap.swift in Sources */,
 				D29273742ED5348A004CAD82 /* HoldRecord.swift in Sources */,
@@ -4879,6 +4698,7 @@
 				D276DAB621336B20007FAA31 /* EvergreenCopyLocationCounts.swift in Sources */,
 				D2CF924422471D210009C06A /* Utils.swift in Sources */,
 				D276DAB721336B20007FAA31 /* MBRecord.swift in Sources */,
+				D219389330A699A2008EB346 /* Logger.swift in Sources */,
 				D233987F2E3BB64F00CBDAEB /* EvergreenAuthService.swift in Sources */,
 				D276DAB821336B20007FAA31 /* OSRFClass.swift in Sources */,
 				D27D87B82E565741006F3C5F /* HoldPart.swift in Sources */,
@@ -4946,6 +4766,7 @@
 				D260755820E0860300795124 /* EvergreenOrganization.swift in Sources */,
 				D27990D020DDD473003B451E /* MainTableViewCell.swift in Sources */,
 				D21981FB235BC7BC003AE531 /* CodedValueMap.swift in Sources */,
+				D236F4C530CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2483F422E5923C100D850CA /* EvergreenAsync.swift in Sources */,
 				D20B2FF022CE7BF500F69848 /* Link.swift in Sources */,
 				D29273732ED5348A004CAD82 /* HoldRecord.swift in Sources */,
@@ -5034,6 +4855,7 @@
 				D263C2A72113DDFE00C35352 /* EvergreenCopyLocationCounts.swift in Sources */,
 				D2CF924222471D210009C06A /* Utils.swift in Sources */,
 				FA64C96020E04D34009973E5 /* MBRecord.swift in Sources */,
+				D219389030A699A2008EB346 /* Logger.swift in Sources */,
 				D233987C2E3BB64F00CBDAEB /* EvergreenAuthService.swift in Sources */,
 				D27990E720DDD473003B451E /* OSRFClass.swift in Sources */,
 				D27D87BA2E565741006F3C5F /* HoldPart.swift in Sources */,
@@ -5083,6 +4905,7 @@
 				D27D87C42E565792006F3C5F /* HoldOptions.swift in Sources */,
 				D2462909273724B1000DC659 /* BookBagsTableViewCell.swift in Sources */,
 				D2AE78502F26E0050062C4B9 /* CopyLocationCounts.swift in Sources */,
+				D236F4C230CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D24D492829D0B7AA00EB9C8A /* ResultsTableViewCell.swift in Sources */,
 				FAA9E31A21962296006BA666 /* ShowCardViewController.swift in Sources */,
 				D29C7210209248F500E90952 /* OSRFCoder.swift in Sources */,
@@ -5224,6 +5047,7 @@
 				D2EBBB6F2ECBD2AB00A1C961 /* EvergreenSearchService.swift in Sources */,
 				D2C3001F2E3C02220082C308 /* GatewayResponse+.swift in Sources */,
 				D299069D2E73130500A3E0E2 /* PersistableOption.swift in Sources */,
+				D219389530A699A2008EB346 /* Logger.swift in Sources */,
 				D2E3B2D62E526BAD00EBFCF0 /* EvergreenCircService.swift in Sources */,
 				D287D51C207AEF3D001AF644 /* Account.swift in Sources */,
 				D27889322F8D9AF7001CA1DF /* Data+base64url.swift in Sources */,
@@ -5243,6 +5067,7 @@
 				D27889462F8DA538001CA1DF /* TokenStoreTests.swift in Sources */,
 				D22D0C8B22425E6500DBB31A /* AnalyticsTests.swift in Sources */,
 				D228684B2ED4CA5200E2DAEB /* TypeHelpersTests.swift in Sources */,
+				D200E5CA30CB8E540044C2FC /* HemlockErrorTests.swift in Sources */,
 				D24D87A32B730D2200F1B77E /* AppBehaviorTests.swift in Sources */,
 				D2806A9121B33F6000F308F4 /* BarcodeUtilsTests.swift in Sources */,
 				D231B52220804DF900478D25 /* AlamoTests.swift in Sources */,
@@ -5328,6 +5153,7 @@
 				D2BDA62B22D176BD00D9B60C /* GatewayResponse.swift in Sources */,
 				D2029B61297DBF89000FF4C1 /* MessageDetailsViewController.swift in Sources */,
 				D233986F2E3BB3EA00CBDAEB /* LoaderService.swift in Sources */,
+				D236F4BF30CC612E0064CEA0 /* NetworkUtils.swift in Sources */,
 				D2C300602E3E660A0082C308 /* EvergreenUserService.swift in Sources */,
 				D2931AA4272DE56500CBA5AA /* BookBagItem.swift in Sources */,
 				D2BDA62C22D176BD00D9B60C /* EvergreenSMSCarrier.swift in Sources */,
@@ -5374,6 +5200,7 @@
 				D2E7E3142F4A28350066D52B /* Collection+.swift in Sources */,
 				D2BDA64522D176BD00D9B60C /* ZXMultiFormatWriter+SafeEncode.m in Sources */,
 				D2D074A02E74D4A9003DFCCF /* PickOneOption.swift in Sources */,
+				D219389430A699A2008EB346 /* Logger.swift in Sources */,
 				D2C300542E3E65AB0082C308 /* UserService.swift in Sources */,
 				D24D491929D0B3E200EB9C8A /* ResultsViewController.swift in Sources */,
 				D2BDA69F22D17A9100D9B60C /* AppFactory.swift in Sources */,
@@ -5487,7 +5314,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = H23XR6LSB9;
 				INFOPLIST_FILE = Source/acorn_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5514,7 +5341,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = H23XR6LSB9;
 				INFOPLIST_FILE = Source/acorn_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5538,7 +5365,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/sagecat_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5563,7 +5390,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/sagecat_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5587,7 +5414,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/indiana_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5612,7 +5439,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/indiana_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5637,7 +5464,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = MC84U89M34;
 				INFOPLIST_FILE = Source/mo_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5664,7 +5491,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = MC84U89M34;
 				INFOPLIST_FILE = Source/mo_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5689,7 +5516,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/owwl_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5714,7 +5541,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/owwl_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5738,7 +5565,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/cwmars_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5763,7 +5590,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/cwmars_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5787,7 +5614,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/hemlock_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5811,7 +5638,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/hemlock_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5859,7 +5686,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -5878,7 +5705,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				MARKETING_VERSION = 4.8.1;
+				MARKETING_VERSION = 4.9.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -5922,7 +5749,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -5935,7 +5762,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				MARKETING_VERSION = 4.8.1;
+				MARKETING_VERSION = 4.9.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -5956,7 +5783,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/pines_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -5984,7 +5811,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/pines_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -6007,7 +5834,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Tests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -6029,7 +5856,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Tests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -6053,7 +5880,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/noble_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -6078,7 +5905,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = FCHUE4234N;
 				INFOPLIST_FILE = Source/noble_app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -6197,12 +6024,36 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/square/valet";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.1.0;
+			};
+		};
+		D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kenstir/zxingify-objc";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = "3.6.9-kenstir.2";
+			};
+		};
 		D26407B62F85BB5600C68CE6 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 5.11.2;
+				minimumVersion = 5.12.2;
+			};
+		};
+		D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pinterest/PINRemoteImage";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.4;
 			};
 		};
 		D2E409042BD1F72C00148FD5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
@@ -6210,8 +6061,10 @@
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 12.0.0;
+				minimumVersion = 13.0.0;
 			};
+			traits = (
+			);
 		};
 		D2FABA37300AE2DF002A5B99 /* XCRemoteSwiftPackageReference "Toast-Swift" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -6224,6 +6077,56 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		D20FCB2430A2548100E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB2630A254DA00E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB2830A254E900E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB2A30A254F900E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB2C30A2550C00E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB2E30A2551A00E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB3030A2552900E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB3230A2553600E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D20FCB3430A2554800E48A5E /* Valet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D20FCB2330A2548100E48A5E /* XCRemoteSwiftPackageReference "valet" */;
+			productName = Valet;
+		};
+		D211A43530A41010004086D4 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
 		D213904B2C5006BA007C4EFD /* FirebaseCrashlytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = D2E409042BD1F72C00148FD5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
@@ -6344,6 +6247,51 @@
 			package = D26407B62F85BB5600C68CE6 /* XCRemoteSwiftPackageReference "Alamofire" */;
 			productName = Alamofire;
 		};
+		D269A6A230A3F18700E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6A830A40B7700E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6AC30A40B9C00E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6AE30A40BBA00E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6B030A40C1200E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6B230A40C2700E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6B430A40C3500E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6B630A40C4000E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
+		D269A6B830A40C4B00E61F64 /* PINRemoteImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D269A6A130A3F18700E61F64 /* XCRemoteSwiftPackageReference "PINRemoteImage" */;
+			productName = PINRemoteImage;
+		};
 		D2C7F2E02CB1FDE300CA46B0 /* FirebaseCrashlytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = D2E409042BD1F72C00148FD5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
@@ -6358,6 +6306,46 @@
 			isa = XCSwiftPackageProductDependency;
 			package = D2E409042BD1F72C00148FD5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseMessaging;
+		};
+		D2F96B8530A4149E002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
+		D2F96B8730A414AB002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
+		D2F96B8930A414B8002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
+		D2F96B8B30A414C1002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
+		D2F96B8D30A414CB002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
+		D2F96B8F30A414D5002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
+		D2F96B9130A414DF002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
+		};
+		D2F96B9330A414E9002D6894 /* ZXingObjC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D211A43430A41010004086D4 /* XCRemoteSwiftPackageReference "zxingify-objc" */;
+			productName = ZXingObjC;
 		};
 		D2FABA38300AE2DF002A5B99 /* Toast */ = {
 			isa = XCSwiftPackageProductDependency;

@@ -15,6 +15,7 @@
 //  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
 
 import UIKit
+import OSLog
 
 class DetailsViewController: UIViewController {
 
@@ -45,6 +46,7 @@ class DetailsViewController: UIViewController {
     var displayOptions = RecordDisplayOptions(enablePlaceHold: true, orgShortName: nil)
 
     private var showExtrasButton: Bool { return App.config.detailsExtraLinkText != nil }
+    private let logger = Logger(subsystem: Bundle.appIdentifier, category: "Details")
 
     //MARK: - Lifecycle
 
@@ -79,7 +81,6 @@ class DetailsViewController: UIViewController {
         setupButtons()
         setupAsyncViews()
         setupExtrasButton()
-        setupOtherRecordLabels()
     }
 
     // these views get setup twice: once during viewDidLoad,
@@ -88,6 +89,7 @@ class DetailsViewController: UIViewController {
         setupInfoVStack()
         setupCopySummary()
         updateButtonViews()
+        setupOtherRecordLabels()
     }
 
     private func setupPageHeader() {
@@ -104,7 +106,7 @@ class DetailsViewController: UIViewController {
         pubinfoLabel.text = record.pubinfo
         physicalDescriptionLabel.text = record.physicalDescription
 
-        Style.styleButton(asPlain: authorButton, trimLeadingInset: true)
+        Style.styleButton(asPlain: authorButton, withContentInsets: Style.trimmedLeadingInsets)
         authorButton.setTitle(record.author, for: .normal)
         authorButton.addTarget(self, action: #selector(authorPressed(sender:)), for: .touchUpInside)
     }
@@ -173,7 +175,7 @@ class DetailsViewController: UIViewController {
 
     private func updateButtonViews() {
         if record.isDeleted {
-            print("updateButtonViews: title:\(record.title) deleted")
+            logger.info("updateButtonViews: title:\(self.record.title) deleted")
             placeHoldButton.isEnabled = false
             copyInfoButton.isEnabled = false
             addToListButton.isEnabled = false
@@ -183,7 +185,7 @@ class DetailsViewController: UIViewController {
         let org = App.svc.consortium.find(byShortName: displayOptions.orgShortName) ?? App.svc.consortium.consortium
         let links = App.behavior.onlineLocations(record: record, forSearchOrg: org?.shortname)
         let numCopies = record.copyCount(atOrgID: org?.id ?? App.svc.consortium.consortiumOrgID)?.count ?? 0
-        print("updateButtonViews: title:\(record.title) links:\(links.count) copies:\(numCopies)")
+        logger.info("updateButtonViews: title:\(self.record.title) links:\(links.count) copies:\(numCopies)")
 
         if numCopies > 0 {
             placeHoldButton.isEnabled = displayOptions.enablePlaceHold
@@ -214,9 +216,9 @@ class DetailsViewController: UIViewController {
         let orgID = consortiumService.find(byShortName: displayOptions.orgShortName)?.id ?? consortiumService.consortiumOrgID
 
         do {
-            print("record.hasAttrs:    \(record.hasAttributes)")
-            print("record.hasMARC:     \(record.hasMARC)")
-            print("record.hasMetadata: \(record.hasMetadata)")
+            logger.info("record.hasAttrs:    \(self.record.hasAttributes)")
+            logger.info("record.hasMARC:     \(self.record.hasMARC)")
+            logger.info("record.hasMetadata: \(self.record.hasMetadata)")
             async let details: Void = App.svc.biblio.loadRecordDetails(forRecord: record, needMARC: App.config.needMARCRecord)
             async let attrs: Void? = try? App.svc.biblio.loadRecordAttributes(forRecord: record)
             async let ccounts: Void = App.svc.biblio.loadRecordCopyCounts(forRecord: record, orgID: orgID)

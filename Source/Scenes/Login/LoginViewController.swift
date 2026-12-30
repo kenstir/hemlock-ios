@@ -29,7 +29,7 @@ class LoginViewController: UIViewController, UITextFieldDelegate {
     @IBOutlet weak var forgotPasswordButton: UIButton!
     @IBOutlet weak var activityIndicator: UIActivityIndicatorView!
 
-    var didCompleteFetch = false
+    var didLoadPrerequisites = false
 
     /// This is a secondary Login to support the "Add Account" action
     var isAddingAccount = false
@@ -38,19 +38,19 @@ class LoginViewController: UIViewController, UITextFieldDelegate {
     var alreadyLoggedIn = false
 
     override func viewDidLoad() {
-        os_log("login: viewDidLoad:   adding=%d last=%@", isAddingAccount, App.credentialManager.lastUsedCredential?.username ?? "(nil)")
+        Logger.vc.info("login: viewDidLoad:   adding=\(self.isAddingAccount) last=\(App.credentialManager.lastUsedCredential?.username ?? "(nil)")")
         super.viewDidLoad()
         setupViews()
     }
-    
+
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
 
-        Task { await self.fetchData() }
+        attemptAutoLogin()
     }
 
     override func viewDidAppear(_ animated: Bool) {
-        os_log("login: viewDidAppear: adding=%d last=%@", isAddingAccount, App.credentialManager.lastUsedCredential?.username ?? "(nil)")
+        Logger.vc.info("login: viewDidAppear: adding=\(self.isAddingAccount) last=\(App.credentialManager.lastUsedCredential?.username ?? "(nil)")")
         super.viewDidAppear(animated)
     }
 
@@ -69,9 +69,8 @@ class LoginViewController: UIViewController, UITextFieldDelegate {
         // handle Return in the text fields
         usernameField.delegate = self
         passwordField.delegate = self
-        
+
         // add style
-        loginButton.isEnabled = false
         Style.styleButton(asInverse: loginButton)
         Style.styleButton(asPlain: cancelButton)
         Style.styleButton(asPlain: forgotPasswordButton)
@@ -88,24 +87,15 @@ class LoginViewController: UIViewController, UITextFieldDelegate {
         self.scrollView.setupKeyboardAutoResizer()
     }
 
-    @MainActor
-    func fetchData() async {
-        self.activityIndicator.startAnimating()
+    func loadStartupPrerequisites() async throws {
+        guard !self.didLoadPrerequisites else { return }
 
-        do {
-            let options = LoaderServiceOptions(clientCacheKey: Bundle.appVersionUrlSafe,
-                                             useHierarchicalOrgTree: App.config.enableHierarchicalOrgTree)
-            try await App.svc.loader.loadStartupPrerequisites(options: options)
-
-            self.loginButton.isEnabled = true
-            self.didCompleteFetch = true
-
-            attemptAutoLogin()
-        } catch {
-            self.presentGatewayAlert(forError: error)
-        }
-
-        self.activityIndicator.stopAnimating()
+        let options = LoaderServiceOptions(
+            clientCacheKey: Bundle.appVersionUrlSafe,
+            useHierarchicalOrgTree: App.config.enableHierarchicalOrgTree
+        )
+        try await App.svc.loader.loadStartupPrerequisites(options: options)
+        self.didLoadPrerequisites = true
     }
 
     //MARK: UITextFieldDelegate
@@ -115,9 +105,7 @@ class LoginViewController: UIViewController, UITextFieldDelegate {
             self.passwordField.becomeFirstResponder()
         } else {
             textField.resignFirstResponder()
-            if self.didCompleteFetch {
-                doLogin()
-            }
+            doLogin()
         }
         return true
     }
@@ -142,37 +130,39 @@ class LoginViewController: UIViewController, UITextFieldDelegate {
     @IBAction func loginPressed(_ sender: Any) {
         doLogin()
     }
-    
+
     func doLogin() {
-        if alreadyLoggedIn {
-            return
-        }
-        guard usernameField.hasText else {
+        guard !alreadyLoggedIn else { return }
+
+        // Neither username nor password can be empty.
+        // Username cannot contain any spaces, so trim it for convenience.
+        // Password can contain spaces, so do not trim it.
+        guard usernameField.hasText, let username = usernameField.text?.trim() else {
             self.view.makeToast("Username cannot be empty")
             return
         }
-        guard passwordField.hasText else {
+        guard passwordField.hasText, let password = passwordField.text else {
             self.view.makeToast("Password cannot be empty")
             return
         }
-        guard let username = usernameField.text,
-              let password = passwordField.text else
-        {
-            return
-        }
-        os_log("login: doLogin: username=%@", username)
+        Logger.vc.info("login: doLogin: username=\(username)")
 
         Task { await doLoginAsync(username: username, password: password) }
     }
 
     @MainActor
     func doLoginAsync(username: String, password: String) async {
+        guard !alreadyLoggedIn, !activityIndicator.isAnimating else { return }
+
         activityIndicator.startAnimating()
 
-        var credential = Credential(username: username, password: password)
         do {
+            try await loadStartupPrerequisites()
+
+            var credential = Credential(username: username, password: password)
             let authtoken = try await App.svc.auth.fetchAuthToken(credential: credential)
             let account = App.svc.user.makeAccount(username: username, password: password, authToken: authtoken)
+            Analytics.authToken = authtoken
 
             try await App.svc.user.loadSession(account: account)
 

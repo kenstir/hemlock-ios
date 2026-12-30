@@ -22,8 +22,7 @@ import Foundation
 import os.log
 
 class Utils {
-    static let log = OSLog(subsystem: Bundle.appIdentifier, category: "Utils")
-
+    /// returns the first non-nil value from a list of optional values, or nil if all are nil
     static func coalesce<T>(_ values: T?...) -> T? {
         for value in values {
             if value != nil {
@@ -33,7 +32,7 @@ class Utils {
         return nil
     }
 
-    // coalesce for Strings returns first non-nil non-empty string
+    /// returns the first non-nil non-empty string, or nil
     static func coalesce(_ values: String?...) -> String? {
         for value in values {
             if let val = value, !val.isEmpty {
@@ -46,20 +45,20 @@ class Utils {
     static func dump(dict: JSONDictionary) {
         for i in dict.keys.sorted() {
             if let val = dict[i], let v = val {
-                print("  \(i) -> \(v)")
+                Logger.data.publicInfo("  \(i) -> \(v)")
             } else {
-                print("  \(i) -> nil")
+                Logger.data.publicInfo("  \(i) -> nil")
             }
         }
     }
-    
+
     static func toString(_ val: Bool?) -> String {
         if let v = val {
             return v ? "true" : "false"
         }
         return "nil"
     }
-    
+
     // Given a pubdate like "2000", "c2002", "[2003]", or "2007-2014",
     // extract the first number as an Int for sorting.
     static func pubdateSortKey(_ pubdate: String?) -> Int? {
@@ -75,7 +74,7 @@ class Utils {
         }
         return nil
     }
-    
+
     // Given a title, return a sort key
     static func titleSortKey(_ title: String?) -> String {
         guard let t = title else { return "" }

@@ -67,21 +67,13 @@ class App {
         account?.clear()
     }
 
-    static func printLaunchInfo() {
-        if let userInfo = launchNotificationUserInfo {
-            let pn = PushNotification(userInfo: userInfo)
-            print("[fcm] pn: \(pn)")
-        }
-        print("")
-    }
-
     static func updateLaunchCount() {
-        if let str = valet.string(forKey: "launchCount"),
+        if let str = try? valet.string(forKey: "launchCount"),
            let val = Int(str) {
             launchCount = val + 1
         } else {
             launchCount = 1
         }
-        valet.set(string: String(launchCount), forKey: "launchCount")
+        try? valet.setString(String(launchCount), forKey: "launchCount")
     }
 }

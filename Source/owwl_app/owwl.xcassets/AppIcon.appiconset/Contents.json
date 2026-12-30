@@ -31,13 +31,11 @@
       "size" : "40x40"
     },
     {
-      "filename" : "owwl_120.png",
       "idiom" : "iphone",
       "scale" : "2x",
       "size" : "60x60"
     },
     {
-      "filename" : "owwl_180.png",
       "idiom" : "iphone",
       "scale" : "3x",
       "size" : "60x60"
@@ -78,13 +76,11 @@
       "size" : "76x76"
     },
     {
-      "filename" : "owwl_152.png",
       "idiom" : "ipad",
       "scale" : "2x",
       "size" : "76x76"
     },
     {
-      "filename" : "owwl_167.png",
       "idiom" : "ipad",
       "scale" : "2x",
       "size" : "83.5x83.5"

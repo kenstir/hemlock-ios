@@ -120,7 +120,7 @@ class SearchViewController: UIViewController {
     
     func setupSearchButton() {
         searchButton.addTarget(self, action: #selector(buttonPressed(sender:)), for: .touchUpInside)
-        Style.styleButton(asInverse: searchButton)
+        Style.styleButton(asInverse: searchButton, withContentInsets: Style.extraWideInsets)
     }
 
     func doSearchOnStartup() {
@@ -185,13 +185,7 @@ class SearchViewController: UIViewController {
 
 extension UISearchBar {
     var textField: UITextField? {
-        if #available(iOS 13.0, *) {
-            return searchTextField
-        } else {
-            let subViews = subviews.flatMap { $0.subviews }
-            let textField = (subViews.filter { $0 is UITextField }).first as? UITextField
-            return textField
-        }
+        return searchTextField
     }
 }
 
@@ -253,7 +247,7 @@ extension SearchViewController: UITableViewDataSource {
         cell.textLabel?.text = entry.title
         cell.detailTextLabel?.text = entry.description
         if indexPath.row == searchClassIndex {
-            os_log("[search] cellForRowAt value=%@", entry.description)
+            Logger.vc.info("[search] cellForRowAt value=\(entry.description, privacy: .private(mask: .hash))")
         }
 
         return cell
@@ -271,7 +265,7 @@ extension SearchViewController: UITableViewDelegate {
         vc.selectedIndex = entry.selectedIndex
 
         vc.selectionChangedHandler = { index, _ in
-            os_log("[search] selection    index=%d", index)
+            Logger.vc.info("[search] selection    index=\(index)")
             entry.selectedIndex = index
             entry.save()
             self.optionsTable.reloadData()
