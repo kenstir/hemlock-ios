@@ -1,27 +1,25 @@
 # iOS Release Notes
 
-## upcoming
+## 4.9.0
 
 ### New
 * This is the last release with support for iOS 15 and iOS 16; starting with version 5.0, we will support iOS 17+
+* New liquid glass app icon (owwl)
 
 ### Fixed
 * Fix issue where Login button was disabled if there was any error during app launch
 * Fix issue where Login could fail on trailing space in username field
 * Fix issue where highland cow appeared for missing jacket cover (cwmars)
 * Fix issue where the synopsis and Subject might be blank on Details screen
+* Fixed error "expected object, got empty" when viewing Holds and an item on hold is marked deleted in the database
 * Fix app display name back to "Evergreen Indiana" (indiana)
 * Fix app display name back to "Missouri Evergreen" (mo)
 * Fix app display name back to "SageCat" (sagecat)
+* Improve user experience of server offline errors.  Report "Server offline" if login fails and the server appears offline.  This improves on "response is not JSON" or "the request timed out".  Add "turn off your VPN" if it appears a VPN is active.
 * chore: Adopt UIScene lifecycle as mandated by iOS 27
 * chore: Migrate all dependencies from Carthage to Swift Package Manager to simplify maintenance
 * chore: Upgrade app dependencies to simplify maintenance
-  - Upgrade to Alamofire-5.12.2
-  - Upgrade to firebase-ios-sdk-13.1.1 and drop unnecessary Firestore dependencies
-  - Upgrade to Valet 5
-  - Upgrade to fastlane 2.241.2
-* chore: Opt out of ad network attribution in Info.plist (cwmars, indiana, mo, owwl, sagecat)
-  Other apps were already opted out
+* chore: Opt out of ad network attribution in Info.plist (cwmars, indiana, mo, owwl, sagecat - Other apps were already opted out)
 * chore: Migrate all logging to structured logging using Logger
 
 ## 4.8.1
